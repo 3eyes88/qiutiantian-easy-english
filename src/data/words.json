@@ -1,0 +1,3902 @@
+[
+  {
+    "id": 1,
+    "word": "about",
+    "chinese": "关于；大约",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "about + 常见表达",
+      "用 about 造句"
+    ],
+    "example": "You will often see “about” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“about”。"
+  },
+  {
+    "id": 2,
+    "word": "after",
+    "chinese": "在……之后",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "after + 常见表达",
+      "用 after 造句"
+    ],
+    "example": "You will often see “after” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“after”。"
+  },
+  {
+    "id": 3,
+    "word": "again",
+    "chinese": "再次",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "again + 常见表达",
+      "用 again 造句"
+    ],
+    "example": "You will often see “again” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“again”。"
+  },
+  {
+    "id": 4,
+    "word": "all",
+    "chinese": "全部",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "all + 常见表达",
+      "用 all 造句"
+    ],
+    "example": "You will often see “all” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“all”。"
+  },
+  {
+    "id": 5,
+    "word": "also",
+    "chinese": "也",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "also + 常见表达",
+      "用 also 造句"
+    ],
+    "example": "You will often see “also” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“also”。"
+  },
+  {
+    "id": 6,
+    "word": "always",
+    "chinese": "总是",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "always + 常见表达",
+      "用 always 造句"
+    ],
+    "example": "You will often see “always” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“always”。"
+  },
+  {
+    "id": 7,
+    "word": "and",
+    "chinese": "和；并且",
+    "partOfSpeech": "连词",
+    "level": "A1",
+    "collocations": [
+      "and + 常见表达",
+      "用 and 造句"
+    ],
+    "example": "You will often see “and” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“and”。"
+  },
+  {
+    "id": 8,
+    "word": "another",
+    "chinese": "另一个",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "another + 常见表达",
+      "用 another 造句"
+    ],
+    "example": "You will often see “another” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“another”。"
+  },
+  {
+    "id": 9,
+    "word": "answer",
+    "chinese": "回答；答案",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "answer + 常见表达",
+      "用 answer 造句"
+    ],
+    "example": "I often use “answer” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“answer”这个词。"
+  },
+  {
+    "id": 10,
+    "word": "any",
+    "chinese": "任何；一些",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "any + 常见表达",
+      "用 any 造句"
+    ],
+    "example": "You will often see “any” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“any”。"
+  },
+  {
+    "id": 11,
+    "word": "ask",
+    "chinese": "问；请求",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "ask + 常见表达",
+      "用 ask 造句"
+    ],
+    "example": "I often use “ask” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“ask”这个词。"
+  },
+  {
+    "id": 12,
+    "word": "at",
+    "chinese": "在",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "at + 常见表达",
+      "用 at 造句"
+    ],
+    "example": "You will often see “at” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“at”。"
+  },
+  {
+    "id": 13,
+    "word": "away",
+    "chinese": "离开",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "away + 常见表达",
+      "用 away 造句"
+    ],
+    "example": "You will often see “away” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“away”。"
+  },
+  {
+    "id": 14,
+    "word": "back",
+    "chinese": "返回；后面",
+    "partOfSpeech": "副词/名词",
+    "level": "A1",
+    "collocations": [
+      "back + 常见表达",
+      "用 back 造句"
+    ],
+    "example": "The word “back” is common in daily English.",
+    "exampleChinese": "“back”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 15,
+    "word": "bad",
+    "chinese": "坏的；糟糕的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "bad + 常见表达",
+      "用 bad 造句"
+    ],
+    "example": "“bad” is a useful word for daily English.",
+    "exampleChinese": "“bad”是日常英语中很实用的词。"
+  },
+  {
+    "id": 16,
+    "word": "be",
+    "chinese": "是；处于",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "be + 常见表达",
+      "用 be 造句"
+    ],
+    "example": "Be clear and kind.",
+    "exampleChinese": "表达要清楚，也要友善。"
+  },
+  {
+    "id": 17,
+    "word": "because",
+    "chinese": "因为",
+    "partOfSpeech": "连词",
+    "level": "A1",
+    "collocations": [
+      "because + 常见表达",
+      "用 because 造句"
+    ],
+    "example": "You will often see “because” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“because”。"
+  },
+  {
+    "id": 18,
+    "word": "before",
+    "chinese": "在……之前",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "before + 常见表达",
+      "用 before 造句"
+    ],
+    "example": "You will often see “before” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“before”。"
+  },
+  {
+    "id": 19,
+    "word": "best",
+    "chinese": "最好的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "best + 常见表达",
+      "用 best 造句"
+    ],
+    "example": "“best” is a useful word for daily English.",
+    "exampleChinese": "“best”是日常英语中很实用的词。"
+  },
+  {
+    "id": 20,
+    "word": "better",
+    "chinese": "更好的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "better + 常见表达",
+      "用 better 造句"
+    ],
+    "example": "“better” is a useful word for daily English.",
+    "exampleChinese": "“better”是日常英语中很实用的词。"
+  },
+  {
+    "id": 21,
+    "word": "big",
+    "chinese": "大的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "big + 常见表达",
+      "用 big 造句"
+    ],
+    "example": "“big” is a useful word for daily English.",
+    "exampleChinese": "“big”是日常英语中很实用的词。"
+  },
+  {
+    "id": 22,
+    "word": "book",
+    "chinese": "书；预订",
+    "partOfSpeech": "名词/动词",
+    "level": "A1",
+    "collocations": [
+      "book + 常见表达",
+      "用 book 造句"
+    ],
+    "example": "I often use “book” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“book”这个词。"
+  },
+  {
+    "id": 23,
+    "word": "both",
+    "chinese": "两者都",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "both + 常见表达",
+      "用 both 造句"
+    ],
+    "example": "You will often see “both” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“both”。"
+  },
+  {
+    "id": 24,
+    "word": "bring",
+    "chinese": "带来",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "bring + 常见表达",
+      "用 bring 造句"
+    ],
+    "example": "I often use “bring” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“bring”这个词。"
+  },
+  {
+    "id": 25,
+    "word": "but",
+    "chinese": "但是",
+    "partOfSpeech": "连词",
+    "level": "A1",
+    "collocations": [
+      "but + 常见表达",
+      "用 but 造句"
+    ],
+    "example": "You will often see “but” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“but”。"
+  },
+  {
+    "id": 26,
+    "word": "buy",
+    "chinese": "购买",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "buy + 常见表达",
+      "用 buy 造句"
+    ],
+    "example": "I often use “buy” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“buy”这个词。"
+  },
+  {
+    "id": 27,
+    "word": "call",
+    "chinese": "打电话；称呼",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "call + 常见表达",
+      "用 call 造句"
+    ],
+    "example": "I often use “call” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“call”这个词。"
+  },
+  {
+    "id": 28,
+    "word": "can",
+    "chinese": "能够",
+    "partOfSpeech": "情态动词",
+    "level": "A1",
+    "collocations": [
+      "can + 常见表达",
+      "用 can 造句"
+    ],
+    "example": "You can start today.",
+    "exampleChinese": "你今天就可以开始。"
+  },
+  {
+    "id": 29,
+    "word": "change",
+    "chinese": "改变；零钱",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "change + 常见表达",
+      "用 change 造句"
+    ],
+    "example": "I often use “change” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“change”这个词。"
+  },
+  {
+    "id": 30,
+    "word": "child",
+    "chinese": "孩子",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "child + 常见表达",
+      "用 child 造句"
+    ],
+    "example": "The word “child” is common in daily English.",
+    "exampleChinese": "“child”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 31,
+    "word": "city",
+    "chinese": "城市",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "city + 常见表达",
+      "用 city 造句"
+    ],
+    "example": "The word “city” is common in daily English.",
+    "exampleChinese": "“city”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 32,
+    "word": "close",
+    "chinese": "关闭；近的",
+    "partOfSpeech": "动词/形容词",
+    "level": "A1",
+    "collocations": [
+      "close + 常见表达",
+      "用 close 造句"
+    ],
+    "example": "I often use “close” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“close”这个词。"
+  },
+  {
+    "id": 33,
+    "word": "come",
+    "chinese": "来",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "come back",
+      "come together"
+    ],
+    "example": "I often use “come” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“come”这个词。"
+  },
+  {
+    "id": 34,
+    "word": "company",
+    "chinese": "公司；陪伴",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "company + 常见表达",
+      "用 company 造句"
+    ],
+    "example": "The word “company” is common in daily English.",
+    "exampleChinese": "“company”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 35,
+    "word": "day",
+    "chinese": "天；白天",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "day + 常见表达",
+      "用 day 造句"
+    ],
+    "example": "The word “day” is common in daily English.",
+    "exampleChinese": "“day”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 36,
+    "word": "different",
+    "chinese": "不同的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "different + 常见表达",
+      "用 different 造句"
+    ],
+    "example": "“different” is a useful word for daily English.",
+    "exampleChinese": "“different”是日常英语中很实用的词。"
+  },
+  {
+    "id": 37,
+    "word": "do",
+    "chinese": "做",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "do + 常见表达",
+      "用 do 造句"
+    ],
+    "example": "I often use “do” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“do”这个词。"
+  },
+  {
+    "id": 38,
+    "word": "down",
+    "chinese": "向下",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "down + 常见表达",
+      "用 down 造句"
+    ],
+    "example": "You will often see “down” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“down”。"
+  },
+  {
+    "id": 39,
+    "word": "early",
+    "chinese": "早的；提早",
+    "partOfSpeech": "形容词/副词",
+    "level": "A1",
+    "collocations": [
+      "early + 常见表达",
+      "用 early 造句"
+    ],
+    "example": "“early” is a useful word for daily English.",
+    "exampleChinese": "“early”是日常英语中很实用的词。"
+  },
+  {
+    "id": 40,
+    "word": "easy",
+    "chinese": "容易的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "easy + 常见表达",
+      "用 easy 造句"
+    ],
+    "example": "“easy” is a useful word for daily English.",
+    "exampleChinese": "“easy”是日常英语中很实用的词。"
+  },
+  {
+    "id": 41,
+    "word": "eat",
+    "chinese": "吃",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "eat + 常见表达",
+      "用 eat 造句"
+    ],
+    "example": "I often use “eat” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“eat”这个词。"
+  },
+  {
+    "id": 42,
+    "word": "end",
+    "chinese": "结束；末尾",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "end + 常见表达",
+      "用 end 造句"
+    ],
+    "example": "I often use “end” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“end”这个词。"
+  },
+  {
+    "id": 43,
+    "word": "enough",
+    "chinese": "足够的",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "enough + 常见表达",
+      "用 enough 造句"
+    ],
+    "example": "You will often see “enough” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“enough”。"
+  },
+  {
+    "id": 44,
+    "word": "even",
+    "chinese": "甚至",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "even + 常见表达",
+      "用 even 造句"
+    ],
+    "example": "You will often see “even” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“even”。"
+  },
+  {
+    "id": 45,
+    "word": "every",
+    "chinese": "每一个",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "every + 常见表达",
+      "用 every 造句"
+    ],
+    "example": "You will often see “every” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“every”。"
+  },
+  {
+    "id": 46,
+    "word": "example",
+    "chinese": "例子",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "example + 常见表达",
+      "用 example 造句"
+    ],
+    "example": "The word “example” is common in daily English.",
+    "exampleChinese": "“example”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 47,
+    "word": "family",
+    "chinese": "家庭",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "family + 常见表达",
+      "用 family 造句"
+    ],
+    "example": "The word “family” is common in daily English.",
+    "exampleChinese": "“family”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 48,
+    "word": "feel",
+    "chinese": "感觉",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "feel better",
+      "feel worried"
+    ],
+    "example": "I often use “feel” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“feel”这个词。"
+  },
+  {
+    "id": 49,
+    "word": "few",
+    "chinese": "少数的",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "few + 常见表达",
+      "用 few 造句"
+    ],
+    "example": "You will often see “few” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“few”。"
+  },
+  {
+    "id": 50,
+    "word": "find",
+    "chinese": "找到；发现",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "find + 常见表达",
+      "用 find 造句"
+    ],
+    "example": "I often use “find” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“find”这个词。"
+  },
+  {
+    "id": 51,
+    "word": "first",
+    "chinese": "第一；首先",
+    "partOfSpeech": "形容词/副词",
+    "level": "A1",
+    "collocations": [
+      "first + 常见表达",
+      "用 first 造句"
+    ],
+    "example": "“first” is a useful word for daily English.",
+    "exampleChinese": "“first”是日常英语中很实用的词。"
+  },
+  {
+    "id": 52,
+    "word": "food",
+    "chinese": "食物",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "food + 常见表达",
+      "用 food 造句"
+    ],
+    "example": "The word “food” is common in daily English.",
+    "exampleChinese": "“food”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 53,
+    "word": "for",
+    "chinese": "为了；给",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "for + 常见表达",
+      "用 for 造句"
+    ],
+    "example": "You will often see “for” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“for”。"
+  },
+  {
+    "id": 54,
+    "word": "friend",
+    "chinese": "朋友",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "friend + 常见表达",
+      "用 friend 造句"
+    ],
+    "example": "The word “friend” is common in daily English.",
+    "exampleChinese": "“friend”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 55,
+    "word": "from",
+    "chinese": "从；来自",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "from + 常见表达",
+      "用 from 造句"
+    ],
+    "example": "You will often see “from” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“from”。"
+  },
+  {
+    "id": 56,
+    "word": "get",
+    "chinese": "得到；变得",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "get ready",
+      "get better"
+    ],
+    "example": "I often use “get” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“get”这个词。"
+  },
+  {
+    "id": 57,
+    "word": "give",
+    "chinese": "给",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "give help",
+      "give an example"
+    ],
+    "example": "I often use “give” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“give”这个词。"
+  },
+  {
+    "id": 58,
+    "word": "go",
+    "chinese": "去",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "go home",
+      "go online"
+    ],
+    "example": "I often use “go” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“go”这个词。"
+  },
+  {
+    "id": 59,
+    "word": "good",
+    "chinese": "好的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "good + 常见表达",
+      "用 good 造句"
+    ],
+    "example": "“good” is a useful word for daily English.",
+    "exampleChinese": "“good”是日常英语中很实用的词。"
+  },
+  {
+    "id": 60,
+    "word": "great",
+    "chinese": "很棒的；大的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "great + 常见表达",
+      "用 great 造句"
+    ],
+    "example": "“great” is a useful word for daily English.",
+    "exampleChinese": "“great”是日常英语中很实用的词。"
+  },
+  {
+    "id": 61,
+    "word": "group",
+    "chinese": "小组；群体",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "group + 常见表达",
+      "用 group 造句"
+    ],
+    "example": "The word “group” is common in daily English.",
+    "exampleChinese": "“group”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 62,
+    "word": "have",
+    "chinese": "有",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "have time",
+      "have a look"
+    ],
+    "example": "I often use “have” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“have”这个词。"
+  },
+  {
+    "id": 63,
+    "word": "help",
+    "chinese": "帮助",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "help someone",
+      "ask for help"
+    ],
+    "example": "I often use “help” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“help”这个词。"
+  },
+  {
+    "id": 64,
+    "word": "here",
+    "chinese": "这里",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "here + 常见表达",
+      "用 here 造句"
+    ],
+    "example": "You will often see “here” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“here”。"
+  },
+  {
+    "id": 65,
+    "word": "home",
+    "chinese": "家；在家",
+    "partOfSpeech": "名词/副词",
+    "level": "A1",
+    "collocations": [
+      "home + 常见表达",
+      "用 home 造句"
+    ],
+    "example": "The word “home” is common in daily English.",
+    "exampleChinese": "“home”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 66,
+    "word": "hope",
+    "chinese": "希望",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "hope + 常见表达",
+      "用 hope 造句"
+    ],
+    "example": "I often use “hope” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“hope”这个词。"
+  },
+  {
+    "id": 67,
+    "word": "how",
+    "chinese": "如何；多么",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "how + 常见表达",
+      "用 how 造句"
+    ],
+    "example": "You will often see “how” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“how”。"
+  },
+  {
+    "id": 68,
+    "word": "idea",
+    "chinese": "想法",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "idea + 常见表达",
+      "用 idea 造句"
+    ],
+    "example": "The word “idea” is common in daily English.",
+    "exampleChinese": "“idea”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 69,
+    "word": "if",
+    "chinese": "如果",
+    "partOfSpeech": "连词",
+    "level": "A1",
+    "collocations": [
+      "if + 常见表达",
+      "用 if 造句"
+    ],
+    "example": "You will often see “if” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“if”。"
+  },
+  {
+    "id": 70,
+    "word": "important",
+    "chinese": "重要的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "important + 常见表达",
+      "用 important 造句"
+    ],
+    "example": "“important” is a useful word for daily English.",
+    "exampleChinese": "“important”是日常英语中很实用的词。"
+  },
+  {
+    "id": 71,
+    "word": "in",
+    "chinese": "在……里面",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "in + 常见表达",
+      "用 in 造句"
+    ],
+    "example": "You will often see “in” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“in”。"
+  },
+  {
+    "id": 72,
+    "word": "into",
+    "chinese": "进入",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "into + 常见表达",
+      "用 into 造句"
+    ],
+    "example": "You will often see “into” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“into”。"
+  },
+  {
+    "id": 73,
+    "word": "job",
+    "chinese": "工作；职位",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "job + 常见表达",
+      "用 job 造句"
+    ],
+    "example": "The word “job” is common in daily English.",
+    "exampleChinese": "“job”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 74,
+    "word": "just",
+    "chinese": "刚刚；只是",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "just + 常见表达",
+      "用 just 造句"
+    ],
+    "example": "You will often see “just” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“just”。"
+  },
+  {
+    "id": 75,
+    "word": "keep",
+    "chinese": "保持；保留",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "keep + 常见表达",
+      "用 keep 造句"
+    ],
+    "example": "I often use “keep” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“keep”这个词。"
+  },
+  {
+    "id": 76,
+    "word": "know",
+    "chinese": "知道；认识",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "know + 常见表达",
+      "用 know 造句"
+    ],
+    "example": "I often use “know” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“know”这个词。"
+  },
+  {
+    "id": 77,
+    "word": "large",
+    "chinese": "大的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "large + 常见表达",
+      "用 large 造句"
+    ],
+    "example": "“large” is a useful word for daily English.",
+    "exampleChinese": "“large”是日常英语中很实用的词。"
+  },
+  {
+    "id": 78,
+    "word": "last",
+    "chinese": "最后的；持续",
+    "partOfSpeech": "形容词/动词",
+    "level": "A1",
+    "collocations": [
+      "last + 常见表达",
+      "用 last 造句"
+    ],
+    "example": "I often use “last” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“last”这个词。"
+  },
+  {
+    "id": 79,
+    "word": "late",
+    "chinese": "晚的；迟到",
+    "partOfSpeech": "形容词/副词",
+    "level": "A1",
+    "collocations": [
+      "late + 常见表达",
+      "用 late 造句"
+    ],
+    "example": "“late” is a useful word for daily English.",
+    "exampleChinese": "“late”是日常英语中很实用的词。"
+  },
+  {
+    "id": 80,
+    "word": "learn",
+    "chinese": "学习",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "learn English",
+      "learn from"
+    ],
+    "example": "I often use “learn” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“learn”这个词。"
+  },
+  {
+    "id": 81,
+    "word": "leave",
+    "chinese": "离开；留下",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "leave + 常见表达",
+      "用 leave 造句"
+    ],
+    "example": "I often use “leave” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“leave”这个词。"
+  },
+  {
+    "id": 82,
+    "word": "life",
+    "chinese": "生活；生命",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "life + 常见表达",
+      "用 life 造句"
+    ],
+    "example": "The word “life” is common in daily English.",
+    "exampleChinese": "“life”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 83,
+    "word": "like",
+    "chinese": "喜欢；像",
+    "partOfSpeech": "动词/介词",
+    "level": "A1",
+    "collocations": [
+      "like + 常见表达",
+      "用 like 造句"
+    ],
+    "example": "I often use “like” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“like”这个词。"
+  },
+  {
+    "id": 84,
+    "word": "little",
+    "chinese": "小的；少量",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "little + 常见表达",
+      "用 little 造句"
+    ],
+    "example": "“little” is a useful word for daily English.",
+    "exampleChinese": "“little”是日常英语中很实用的词。"
+  },
+  {
+    "id": 85,
+    "word": "live",
+    "chinese": "生活；居住",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "live + 常见表达",
+      "用 live 造句"
+    ],
+    "example": "I often use “live” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“live”这个词。"
+  },
+  {
+    "id": 86,
+    "word": "long",
+    "chinese": "长的；长时间",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "long + 常见表达",
+      "用 long 造句"
+    ],
+    "example": "“long” is a useful word for daily English.",
+    "exampleChinese": "“long”是日常英语中很实用的词。"
+  },
+  {
+    "id": 87,
+    "word": "look",
+    "chinese": "看；看起来",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "look good",
+      "look for"
+    ],
+    "example": "I often use “look” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“look”这个词。"
+  },
+  {
+    "id": 88,
+    "word": "love",
+    "chinese": "爱；喜欢",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "love + 常见表达",
+      "用 love 造句"
+    ],
+    "example": "I often use “love” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“love”这个词。"
+  },
+  {
+    "id": 89,
+    "word": "make",
+    "chinese": "制作；使得",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "make a plan",
+      "make time"
+    ],
+    "example": "I often use “make” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“make”这个词。"
+  },
+  {
+    "id": 90,
+    "word": "man",
+    "chinese": "男人；人",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "man + 常见表达",
+      "用 man 造句"
+    ],
+    "example": "The word “man” is common in daily English.",
+    "exampleChinese": "“man”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 91,
+    "word": "many",
+    "chinese": "许多",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "many + 常见表达",
+      "用 many 造句"
+    ],
+    "example": "You will often see “many” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“many”。"
+  },
+  {
+    "id": 92,
+    "word": "meet",
+    "chinese": "见面；认识",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "meet + 常见表达",
+      "用 meet 造句"
+    ],
+    "example": "I often use “meet” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“meet”这个词。"
+  },
+  {
+    "id": 93,
+    "word": "money",
+    "chinese": "钱",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "money + 常见表达",
+      "用 money 造句"
+    ],
+    "example": "The word “money” is common in daily English.",
+    "exampleChinese": "“money”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 94,
+    "word": "more",
+    "chinese": "更多",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "more + 常见表达",
+      "用 more 造句"
+    ],
+    "example": "You will often see “more” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“more”。"
+  },
+  {
+    "id": 95,
+    "word": "most",
+    "chinese": "大多数；最",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "most + 常见表达",
+      "用 most 造句"
+    ],
+    "example": "You will often see “most” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“most”。"
+  },
+  {
+    "id": 96,
+    "word": "move",
+    "chinese": "移动；搬家",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "move + 常见表达",
+      "用 move 造句"
+    ],
+    "example": "I often use “move” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“move”这个词。"
+  },
+  {
+    "id": 97,
+    "word": "much",
+    "chinese": "许多；非常",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "much + 常见表达",
+      "用 much 造句"
+    ],
+    "example": "You will often see “much” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“much”。"
+  },
+  {
+    "id": 98,
+    "word": "name",
+    "chinese": "名字；命名",
+    "partOfSpeech": "名词/动词",
+    "level": "A1",
+    "collocations": [
+      "name + 常见表达",
+      "用 name 造句"
+    ],
+    "example": "I often use “name” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“name”这个词。"
+  },
+  {
+    "id": 99,
+    "word": "need",
+    "chinese": "需要",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "need + 常见表达",
+      "用 need 造句"
+    ],
+    "example": "I often use “need” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“need”这个词。"
+  },
+  {
+    "id": 100,
+    "word": "never",
+    "chinese": "从不",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "never + 常见表达",
+      "用 never 造句"
+    ],
+    "example": "You will often see “never” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“never”。"
+  },
+  {
+    "id": 101,
+    "word": "new",
+    "chinese": "新的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "new + 常见表达",
+      "用 new 造句"
+    ],
+    "example": "“new” is a useful word for daily English.",
+    "exampleChinese": "“new”是日常英语中很实用的词。"
+  },
+  {
+    "id": 102,
+    "word": "next",
+    "chinese": "下一个",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "next + 常见表达",
+      "用 next 造句"
+    ],
+    "example": "“next” is a useful word for daily English.",
+    "exampleChinese": "“next”是日常英语中很实用的词。"
+  },
+  {
+    "id": 103,
+    "word": "night",
+    "chinese": "夜晚",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "night + 常见表达",
+      "用 night 造句"
+    ],
+    "example": "The word “night” is common in daily English.",
+    "exampleChinese": "“night”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 104,
+    "word": "no",
+    "chinese": "不；没有",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "no + 常见表达",
+      "用 no 造句"
+    ],
+    "example": "You will often see “no” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“no”。"
+  },
+  {
+    "id": 105,
+    "word": "not",
+    "chinese": "不",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "not + 常见表达",
+      "用 not 造句"
+    ],
+    "example": "You will often see “not” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“not”。"
+  },
+  {
+    "id": 106,
+    "word": "now",
+    "chinese": "现在",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "now + 常见表达",
+      "用 now 造句"
+    ],
+    "example": "You will often see “now” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“now”。"
+  },
+  {
+    "id": 107,
+    "word": "number",
+    "chinese": "数字；数量",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "number + 常见表达",
+      "用 number 造句"
+    ],
+    "example": "The word “number” is common in daily English.",
+    "exampleChinese": "“number”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 108,
+    "word": "of",
+    "chinese": "……的",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "of + 常见表达",
+      "用 of 造句"
+    ],
+    "example": "You will often see “of” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“of”。"
+  },
+  {
+    "id": 109,
+    "word": "off",
+    "chinese": "离开；关闭",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "off + 常见表达",
+      "用 off 造句"
+    ],
+    "example": "You will often see “off” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“off”。"
+  },
+  {
+    "id": 110,
+    "word": "often",
+    "chinese": "经常",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "often + 常见表达",
+      "用 often 造句"
+    ],
+    "example": "You will often see “often” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“often”。"
+  },
+  {
+    "id": 111,
+    "word": "old",
+    "chinese": "旧的；年老的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "old + 常见表达",
+      "用 old 造句"
+    ],
+    "example": "“old” is a useful word for daily English.",
+    "exampleChinese": "“old”是日常英语中很实用的词。"
+  },
+  {
+    "id": 112,
+    "word": "on",
+    "chinese": "在……上；开启",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "on + 常见表达",
+      "用 on 造句"
+    ],
+    "example": "You will often see “on” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“on”。"
+  },
+  {
+    "id": 113,
+    "word": "one",
+    "chinese": "一；一个",
+    "partOfSpeech": "数词",
+    "level": "A1",
+    "collocations": [
+      "one + 常见表达",
+      "用 one 造句"
+    ],
+    "example": "You will often see “one” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“one”。"
+  },
+  {
+    "id": 114,
+    "word": "only",
+    "chinese": "仅仅；唯一的",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "only + 常见表达",
+      "用 only 造句"
+    ],
+    "example": "You will often see “only” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“only”。"
+  },
+  {
+    "id": 115,
+    "word": "open",
+    "chinese": "打开；开放的",
+    "partOfSpeech": "动词/形容词",
+    "level": "A1",
+    "collocations": [
+      "open + 常见表达",
+      "用 open 造句"
+    ],
+    "example": "I often use “open” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“open”这个词。"
+  },
+  {
+    "id": 116,
+    "word": "or",
+    "chinese": "或者",
+    "partOfSpeech": "连词",
+    "level": "A1",
+    "collocations": [
+      "or + 常见表达",
+      "用 or 造句"
+    ],
+    "example": "You will often see “or” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“or”。"
+  },
+  {
+    "id": 117,
+    "word": "other",
+    "chinese": "其他的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "other + 常见表达",
+      "用 other 造句"
+    ],
+    "example": "“other” is a useful word for daily English.",
+    "exampleChinese": "“other”是日常英语中很实用的词。"
+  },
+  {
+    "id": 118,
+    "word": "out",
+    "chinese": "出去；在外",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "out + 常见表达",
+      "用 out 造句"
+    ],
+    "example": "You will often see “out” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“out”。"
+  },
+  {
+    "id": 119,
+    "word": "over",
+    "chinese": "在……上方；结束",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "over + 常见表达",
+      "用 over 造句"
+    ],
+    "example": "You will often see “over” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“over”。"
+  },
+  {
+    "id": 120,
+    "word": "part",
+    "chinese": "部分",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "part + 常见表达",
+      "用 part 造句"
+    ],
+    "example": "The word “part” is common in daily English.",
+    "exampleChinese": "“part”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 121,
+    "word": "people",
+    "chinese": "人们",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "people + 常见表达",
+      "用 people 造句"
+    ],
+    "example": "The word “people” is common in daily English.",
+    "exampleChinese": "“people”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 122,
+    "word": "place",
+    "chinese": "地方；放置",
+    "partOfSpeech": "名词/动词",
+    "level": "A1",
+    "collocations": [
+      "place + 常见表达",
+      "用 place 造句"
+    ],
+    "example": "I often use “place” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“place”这个词。"
+  },
+  {
+    "id": 123,
+    "word": "plan",
+    "chinese": "计划",
+    "partOfSpeech": "名词/动词",
+    "level": "A1",
+    "collocations": [
+      "plan + 常见表达",
+      "用 plan 造句"
+    ],
+    "example": "I often use “plan” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“plan”这个词。"
+  },
+  {
+    "id": 124,
+    "word": "play",
+    "chinese": "玩；播放",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "play + 常见表达",
+      "用 play 造句"
+    ],
+    "example": "I often use “play” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“play”这个词。"
+  },
+  {
+    "id": 125,
+    "word": "please",
+    "chinese": "请；使高兴",
+    "partOfSpeech": "副词/动词",
+    "level": "A1",
+    "collocations": [
+      "please + 常见表达",
+      "用 please 造句"
+    ],
+    "example": "I often use “please” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“please”这个词。"
+  },
+  {
+    "id": 126,
+    "word": "point",
+    "chinese": "重点；指出",
+    "partOfSpeech": "名词/动词",
+    "level": "A1",
+    "collocations": [
+      "point + 常见表达",
+      "用 point 造句"
+    ],
+    "example": "I often use “point” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“point”这个词。"
+  },
+  {
+    "id": 127,
+    "word": "problem",
+    "chinese": "问题",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "problem + 常见表达",
+      "用 problem 造句"
+    ],
+    "example": "The word “problem” is common in daily English.",
+    "exampleChinese": "“problem”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 128,
+    "word": "put",
+    "chinese": "放",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "put + 常见表达",
+      "用 put 造句"
+    ],
+    "example": "I often use “put” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“put”这个词。"
+  },
+  {
+    "id": 129,
+    "word": "question",
+    "chinese": "问题；提问",
+    "partOfSpeech": "名词/动词",
+    "level": "A1",
+    "collocations": [
+      "question + 常见表达",
+      "用 question 造句"
+    ],
+    "example": "I often use “question” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“question”这个词。"
+  },
+  {
+    "id": 130,
+    "word": "read",
+    "chinese": "阅读",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "read + 常见表达",
+      "用 read 造句"
+    ],
+    "example": "I often use “read” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“read”这个词。"
+  },
+  {
+    "id": 131,
+    "word": "really",
+    "chinese": "确实；非常",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "really + 常见表达",
+      "用 really 造句"
+    ],
+    "example": "You will often see “really” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“really”。"
+  },
+  {
+    "id": 132,
+    "word": "right",
+    "chinese": "正确的；右边",
+    "partOfSpeech": "形容词/名词",
+    "level": "A1",
+    "collocations": [
+      "right + 常见表达",
+      "用 right 造句"
+    ],
+    "example": "“right” is a useful word for daily English.",
+    "exampleChinese": "“right”是日常英语中很实用的词。"
+  },
+  {
+    "id": 133,
+    "word": "same",
+    "chinese": "相同的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "same + 常见表达",
+      "用 same 造句"
+    ],
+    "example": "“same” is a useful word for daily English.",
+    "exampleChinese": "“same”是日常英语中很实用的词。"
+  },
+  {
+    "id": 134,
+    "word": "say",
+    "chinese": "说",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "say + 常见表达",
+      "用 say 造句"
+    ],
+    "example": "I often use “say” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“say”这个词。"
+  },
+  {
+    "id": 135,
+    "word": "school",
+    "chinese": "学校",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "school + 常见表达",
+      "用 school 造句"
+    ],
+    "example": "The word “school” is common in daily English.",
+    "exampleChinese": "“school”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 136,
+    "word": "see",
+    "chinese": "看见；明白",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "see + 常见表达",
+      "用 see 造句"
+    ],
+    "example": "I often use “see” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“see”这个词。"
+  },
+  {
+    "id": 137,
+    "word": "seem",
+    "chinese": "似乎",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "seem + 常见表达",
+      "用 seem 造句"
+    ],
+    "example": "I often use “seem” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“seem”这个词。"
+  },
+  {
+    "id": 138,
+    "word": "small",
+    "chinese": "小的",
+    "partOfSpeech": "形容词",
+    "level": "A1",
+    "collocations": [
+      "small + 常见表达",
+      "用 small 造句"
+    ],
+    "example": "“small” is a useful word for daily English.",
+    "exampleChinese": "“small”是日常英语中很实用的词。"
+  },
+  {
+    "id": 139,
+    "word": "so",
+    "chinese": "所以；如此",
+    "partOfSpeech": "副词/连词",
+    "level": "A1",
+    "collocations": [
+      "so + 常见表达",
+      "用 so 造句"
+    ],
+    "example": "You will often see “so” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“so”。"
+  },
+  {
+    "id": 140,
+    "word": "some",
+    "chinese": "一些",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "some + 常见表达",
+      "用 some 造句"
+    ],
+    "example": "You will often see “some” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“some”。"
+  },
+  {
+    "id": 141,
+    "word": "something",
+    "chinese": "某事；某物",
+    "partOfSpeech": "代词",
+    "level": "A1",
+    "collocations": [
+      "something + 常见表达",
+      "用 something 造句"
+    ],
+    "example": "You will often see “something” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“something”。"
+  },
+  {
+    "id": 142,
+    "word": "start",
+    "chinese": "开始",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "start + 常见表达",
+      "用 start 造句"
+    ],
+    "example": "I often use “start” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“start”这个词。"
+  },
+  {
+    "id": 143,
+    "word": "still",
+    "chinese": "仍然",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "still + 常见表达",
+      "用 still 造句"
+    ],
+    "example": "You will often see “still” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“still”。"
+  },
+  {
+    "id": 144,
+    "word": "stop",
+    "chinese": "停止；车站",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "stop + 常见表达",
+      "用 stop 造句"
+    ],
+    "example": "I often use “stop” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“stop”这个词。"
+  },
+  {
+    "id": 145,
+    "word": "take",
+    "chinese": "拿；花费",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "take time",
+      "take a break"
+    ],
+    "example": "I often use “take” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“take”这个词。"
+  },
+  {
+    "id": 146,
+    "word": "talk",
+    "chinese": "交谈",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "talk + 常见表达",
+      "用 talk 造句"
+    ],
+    "example": "I often use “talk” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“talk”这个词。"
+  },
+  {
+    "id": 147,
+    "word": "tell",
+    "chinese": "告诉",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "tell + 常见表达",
+      "用 tell 造句"
+    ],
+    "example": "I often use “tell” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“tell”这个词。"
+  },
+  {
+    "id": 148,
+    "word": "thank",
+    "chinese": "感谢",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "thank + 常见表达",
+      "用 thank 造句"
+    ],
+    "example": "I often use “thank” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“thank”这个词。"
+  },
+  {
+    "id": 149,
+    "word": "that",
+    "chinese": "那个；那",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "that + 常见表达",
+      "用 that 造句"
+    ],
+    "example": "You will often see “that” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“that”。"
+  },
+  {
+    "id": 150,
+    "word": "then",
+    "chinese": "然后；当时",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "then + 常见表达",
+      "用 then 造句"
+    ],
+    "example": "You will often see “then” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“then”。"
+  },
+  {
+    "id": 151,
+    "word": "there",
+    "chinese": "那里",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "there + 常见表达",
+      "用 there 造句"
+    ],
+    "example": "You will often see “there” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“there”。"
+  },
+  {
+    "id": 152,
+    "word": "thing",
+    "chinese": "事情；东西",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "thing + 常见表达",
+      "用 thing 造句"
+    ],
+    "example": "The word “thing” is common in daily English.",
+    "exampleChinese": "“thing”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 153,
+    "word": "think",
+    "chinese": "想；认为",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "think + 常见表达",
+      "用 think 造句"
+    ],
+    "example": "I often use “think” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“think”这个词。"
+  },
+  {
+    "id": 154,
+    "word": "this",
+    "chinese": "这个",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "this + 常见表达",
+      "用 this 造句"
+    ],
+    "example": "You will often see “this” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“this”。"
+  },
+  {
+    "id": 155,
+    "word": "time",
+    "chinese": "时间；次数",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "time + 常见表达",
+      "用 time 造句"
+    ],
+    "example": "The word “time” is common in daily English.",
+    "exampleChinese": "“time”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 156,
+    "word": "today",
+    "chinese": "今天",
+    "partOfSpeech": "副词/名词",
+    "level": "A1",
+    "collocations": [
+      "today + 常见表达",
+      "用 today 造句"
+    ],
+    "example": "The word “today” is common in daily English.",
+    "exampleChinese": "“today”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 157,
+    "word": "too",
+    "chinese": "也；太",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "too + 常见表达",
+      "用 too 造句"
+    ],
+    "example": "You will often see “too” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“too”。"
+  },
+  {
+    "id": 158,
+    "word": "try",
+    "chinese": "尝试",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "try + 常见表达",
+      "用 try 造句"
+    ],
+    "example": "I often use “try” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“try”这个词。"
+  },
+  {
+    "id": 159,
+    "word": "under",
+    "chinese": "在……下面",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "under + 常见表达",
+      "用 under 造句"
+    ],
+    "example": "You will often see “under” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“under”。"
+  },
+  {
+    "id": 160,
+    "word": "up",
+    "chinese": "向上；起来",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "up + 常见表达",
+      "用 up 造句"
+    ],
+    "example": "You will often see “up” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“up”。"
+  },
+  {
+    "id": 161,
+    "word": "use",
+    "chinese": "使用；用途",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "use a phone",
+      "easy to use"
+    ],
+    "example": "I often use “use” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“use”这个词。"
+  },
+  {
+    "id": 162,
+    "word": "very",
+    "chinese": "非常",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "very + 常见表达",
+      "用 very 造句"
+    ],
+    "example": "You will often see “very” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“very”。"
+  },
+  {
+    "id": 163,
+    "word": "wait",
+    "chinese": "等待",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "wait + 常见表达",
+      "用 wait 造句"
+    ],
+    "example": "I often use “wait” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“wait”这个词。"
+  },
+  {
+    "id": 164,
+    "word": "want",
+    "chinese": "想要",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "want + 常见表达",
+      "用 want 造句"
+    ],
+    "example": "I often use “want” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“want”这个词。"
+  },
+  {
+    "id": 165,
+    "word": "water",
+    "chinese": "水",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "water + 常见表达",
+      "用 water 造句"
+    ],
+    "example": "The word “water” is common in daily English.",
+    "exampleChinese": "“water”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 166,
+    "word": "way",
+    "chinese": "方式；道路",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "way + 常见表达",
+      "用 way 造句"
+    ],
+    "example": "The word “way” is common in daily English.",
+    "exampleChinese": "“way”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 167,
+    "word": "week",
+    "chinese": "周",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "week + 常见表达",
+      "用 week 造句"
+    ],
+    "example": "The word “week” is common in daily English.",
+    "exampleChinese": "“week”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 168,
+    "word": "well",
+    "chinese": "好地；健康的",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "well + 常见表达",
+      "用 well 造句"
+    ],
+    "example": "You will often see “well” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“well”。"
+  },
+  {
+    "id": 169,
+    "word": "what",
+    "chinese": "什么",
+    "partOfSpeech": "代词",
+    "level": "A1",
+    "collocations": [
+      "what + 常见表达",
+      "用 what 造句"
+    ],
+    "example": "You will often see “what” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“what”。"
+  },
+  {
+    "id": 170,
+    "word": "when",
+    "chinese": "什么时候；当……时",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "when + 常见表达",
+      "用 when 造句"
+    ],
+    "example": "You will often see “when” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“when”。"
+  },
+  {
+    "id": 171,
+    "word": "where",
+    "chinese": "哪里",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "where + 常见表达",
+      "用 where 造句"
+    ],
+    "example": "You will often see “where” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“where”。"
+  },
+  {
+    "id": 172,
+    "word": "which",
+    "chinese": "哪一个",
+    "partOfSpeech": "限定词",
+    "level": "A1",
+    "collocations": [
+      "which + 常见表达",
+      "用 which 造句"
+    ],
+    "example": "You will often see “which” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“which”。"
+  },
+  {
+    "id": 173,
+    "word": "who",
+    "chinese": "谁",
+    "partOfSpeech": "代词",
+    "level": "A1",
+    "collocations": [
+      "who + 常见表达",
+      "用 who 造句"
+    ],
+    "example": "You will often see “who” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“who”。"
+  },
+  {
+    "id": 174,
+    "word": "why",
+    "chinese": "为什么",
+    "partOfSpeech": "副词",
+    "level": "A1",
+    "collocations": [
+      "why + 常见表达",
+      "用 why 造句"
+    ],
+    "example": "You will often see “why” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“why”。"
+  },
+  {
+    "id": 175,
+    "word": "with",
+    "chinese": "和；带有",
+    "partOfSpeech": "介词",
+    "level": "A1",
+    "collocations": [
+      "with + 常见表达",
+      "用 with 造句"
+    ],
+    "example": "You will often see “with” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“with”。"
+  },
+  {
+    "id": 176,
+    "word": "woman",
+    "chinese": "女人",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "woman + 常见表达",
+      "用 woman 造句"
+    ],
+    "example": "The word “woman” is common in daily English.",
+    "exampleChinese": "“woman”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 177,
+    "word": "work",
+    "chinese": "工作；起作用",
+    "partOfSpeech": "动词/名词",
+    "level": "A1",
+    "collocations": [
+      "work together",
+      "work well"
+    ],
+    "example": "I often use “work” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“work”这个词。"
+  },
+  {
+    "id": 178,
+    "word": "world",
+    "chinese": "世界",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "world + 常见表达",
+      "用 world 造句"
+    ],
+    "example": "The word “world” is common in daily English.",
+    "exampleChinese": "“world”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 179,
+    "word": "write",
+    "chinese": "写",
+    "partOfSpeech": "动词",
+    "level": "A1",
+    "collocations": [
+      "write + 常见表达",
+      "用 write 造句"
+    ],
+    "example": "I often use “write” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“write”这个词。"
+  },
+  {
+    "id": 180,
+    "word": "year",
+    "chinese": "年",
+    "partOfSpeech": "名词",
+    "level": "A1",
+    "collocations": [
+      "year + 常见表达",
+      "用 year 造句"
+    ],
+    "example": "The word “year” is common in daily English.",
+    "exampleChinese": "“year”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 181,
+    "word": "able",
+    "chinese": "能够的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "able + 常见表达",
+      "用 able 造句"
+    ],
+    "example": "“able” is a useful word for daily English.",
+    "exampleChinese": "“able”是日常英语中很实用的词。"
+  },
+  {
+    "id": 182,
+    "word": "account",
+    "chinese": "账户；说明",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "account + 常见表达",
+      "用 account 造句"
+    ],
+    "example": "The word “account” is common in daily English.",
+    "exampleChinese": "“account”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 183,
+    "word": "add",
+    "chinese": "添加",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "add + 常见表达",
+      "用 add 造句"
+    ],
+    "example": "I often use “add” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“add”这个词。"
+  },
+  {
+    "id": 184,
+    "word": "almost",
+    "chinese": "几乎",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "almost + 常见表达",
+      "用 almost 造句"
+    ],
+    "example": "You will often see “almost” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“almost”。"
+  },
+  {
+    "id": 185,
+    "word": "already",
+    "chinese": "已经",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "already + 常见表达",
+      "用 already 造句"
+    ],
+    "example": "You will often see “already” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“already”。"
+  },
+  {
+    "id": 186,
+    "word": "around",
+    "chinese": "周围；大约",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "around + 常见表达",
+      "用 around 造句"
+    ],
+    "example": "You will often see “around” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“around”。"
+  },
+  {
+    "id": 187,
+    "word": "available",
+    "chinese": "可用的；有空的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "available + 常见表达",
+      "用 available 造句"
+    ],
+    "example": "“available” is a useful word for daily English.",
+    "exampleChinese": "“available”是日常英语中很实用的词。"
+  },
+  {
+    "id": 188,
+    "word": "become",
+    "chinese": "变成",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "become + 常见表达",
+      "用 become 造句"
+    ],
+    "example": "I often use “become” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“become”这个词。"
+  },
+  {
+    "id": 189,
+    "word": "begin",
+    "chinese": "开始",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "begin + 常见表达",
+      "用 begin 造句"
+    ],
+    "example": "I often use “begin” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“begin”这个词。"
+  },
+  {
+    "id": 190,
+    "word": "believe",
+    "chinese": "相信",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "believe + 常见表达",
+      "用 believe 造句"
+    ],
+    "example": "I often use “believe” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“believe”这个词。"
+  },
+  {
+    "id": 191,
+    "word": "break",
+    "chinese": "打破；休息",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "break + 常见表达",
+      "用 break 造句"
+    ],
+    "example": "I often use “break” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“break”这个词。"
+  },
+  {
+    "id": 192,
+    "word": "build",
+    "chinese": "建造；建立",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "build + 常见表达",
+      "用 build 造句"
+    ],
+    "example": "I often use “build” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“build”这个词。"
+  },
+  {
+    "id": 193,
+    "word": "business",
+    "chinese": "生意；商业",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "business + 常见表达",
+      "用 business 造句"
+    ],
+    "example": "The word “business” is common in daily English.",
+    "exampleChinese": "“business”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 194,
+    "word": "care",
+    "chinese": "关心；照顾",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "care + 常见表达",
+      "用 care 造句"
+    ],
+    "example": "I often use “care” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“care”这个词。"
+  },
+  {
+    "id": 195,
+    "word": "carry",
+    "chinese": "携带",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "carry + 常见表达",
+      "用 carry 造句"
+    ],
+    "example": "I often use “carry” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“carry”这个词。"
+  },
+  {
+    "id": 196,
+    "word": "check",
+    "chinese": "检查；查看",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "check online",
+      "check the price"
+    ],
+    "example": "I often use “check” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“check”这个词。"
+  },
+  {
+    "id": 197,
+    "word": "choose",
+    "chinese": "选择",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "choose + 常见表达",
+      "用 choose 造句"
+    ],
+    "example": "I often use “choose” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“choose”这个词。"
+  },
+  {
+    "id": 198,
+    "word": "clear",
+    "chinese": "清楚的；清理",
+    "partOfSpeech": "形容词/动词",
+    "level": "A2",
+    "collocations": [
+      "clear + 常见表达",
+      "用 clear 造句"
+    ],
+    "example": "I often use “clear” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“clear”这个词。"
+  },
+  {
+    "id": 199,
+    "word": "computer",
+    "chinese": "电脑",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "computer + 常见表达",
+      "用 computer 造句"
+    ],
+    "example": "The word “computer” is common in daily English.",
+    "exampleChinese": "“computer”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 200,
+    "word": "cost",
+    "chinese": "花费；成本",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "cost + 常见表达",
+      "用 cost 造句"
+    ],
+    "example": "I often use “cost” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“cost”这个词。"
+  },
+  {
+    "id": 201,
+    "word": "create",
+    "chinese": "创造；创建",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "create + 常见表达",
+      "用 create 造句"
+    ],
+    "example": "I often use “create” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“create”这个词。"
+  },
+  {
+    "id": 202,
+    "word": "decide",
+    "chinese": "决定",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "decide + 常见表达",
+      "用 decide 造句"
+    ],
+    "example": "I often use “decide” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“decide”这个词。"
+  },
+  {
+    "id": 203,
+    "word": "door",
+    "chinese": "门",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "door + 常见表达",
+      "用 door 造句"
+    ],
+    "example": "The word “door” is common in daily English.",
+    "exampleChinese": "“door”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 204,
+    "word": "during",
+    "chinese": "在……期间",
+    "partOfSpeech": "介词",
+    "level": "A2",
+    "collocations": [
+      "during + 常见表达",
+      "用 during 造句"
+    ],
+    "example": "You will often see “during” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“during”。"
+  },
+  {
+    "id": 205,
+    "word": "each",
+    "chinese": "每个",
+    "partOfSpeech": "限定词",
+    "level": "A2",
+    "collocations": [
+      "each + 常见表达",
+      "用 each 造句"
+    ],
+    "example": "You will often see “each” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“each”。"
+  },
+  {
+    "id": 206,
+    "word": "ever",
+    "chinese": "曾经",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "ever + 常见表达",
+      "用 ever 造句"
+    ],
+    "example": "You will often see “ever” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“ever”。"
+  },
+  {
+    "id": 207,
+    "word": "experience",
+    "chinese": "经历；体验",
+    "partOfSpeech": "名词/动词",
+    "level": "A2",
+    "collocations": [
+      "experience + 常见表达",
+      "用 experience 造句"
+    ],
+    "example": "I often use “experience” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“experience”这个词。"
+  },
+  {
+    "id": 208,
+    "word": "explain",
+    "chinese": "解释",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "explain + 常见表达",
+      "用 explain 造句"
+    ],
+    "example": "I often use “explain” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“explain”这个词。"
+  },
+  {
+    "id": 209,
+    "word": "fact",
+    "chinese": "事实",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "fact + 常见表达",
+      "用 fact 造句"
+    ],
+    "example": "The word “fact” is common in daily English.",
+    "exampleChinese": "“fact”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 210,
+    "word": "follow",
+    "chinese": "跟随；遵循",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "follow + 常见表达",
+      "用 follow 造句"
+    ],
+    "example": "I often use “follow” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“follow”这个词。"
+  },
+  {
+    "id": 211,
+    "word": "free",
+    "chinese": "免费的；自由的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "free + 常见表达",
+      "用 free 造句"
+    ],
+    "example": "“free” is a useful word for daily English.",
+    "exampleChinese": "“free”是日常英语中很实用的词。"
+  },
+  {
+    "id": 212,
+    "word": "full",
+    "chinese": "满的；完整的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "full + 常见表达",
+      "用 full 造句"
+    ],
+    "example": "“full” is a useful word for daily English.",
+    "exampleChinese": "“full”是日常英语中很实用的词。"
+  },
+  {
+    "id": 213,
+    "word": "game",
+    "chinese": "游戏；比赛",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "game + 常见表达",
+      "用 game 造句"
+    ],
+    "example": "The word “game” is common in daily English.",
+    "exampleChinese": "“game”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 214,
+    "word": "happen",
+    "chinese": "发生",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "happen + 常见表达",
+      "用 happen 造句"
+    ],
+    "example": "I often use “happen” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“happen”这个词。"
+  },
+  {
+    "id": 215,
+    "word": "hard",
+    "chinese": "困难的；努力地",
+    "partOfSpeech": "形容词/副词",
+    "level": "A2",
+    "collocations": [
+      "hard + 常见表达",
+      "用 hard 造句"
+    ],
+    "example": "“hard” is a useful word for daily English.",
+    "exampleChinese": "“hard”是日常英语中很实用的词。"
+  },
+  {
+    "id": 216,
+    "word": "hear",
+    "chinese": "听见",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "hear + 常见表达",
+      "用 hear 造句"
+    ],
+    "example": "I often use “hear” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“hear”这个词。"
+  },
+  {
+    "id": 217,
+    "word": "high",
+    "chinese": "高的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "high + 常见表达",
+      "用 high 造句"
+    ],
+    "example": "“high” is a useful word for daily English.",
+    "exampleChinese": "“high”是日常英语中很实用的词。"
+  },
+  {
+    "id": 218,
+    "word": "hold",
+    "chinese": "拿着；举行",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "hold + 常见表达",
+      "用 hold 造句"
+    ],
+    "example": "I often use “hold” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“hold”这个词。"
+  },
+  {
+    "id": 219,
+    "word": "hour",
+    "chinese": "小时",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "hour + 常见表达",
+      "用 hour 造句"
+    ],
+    "example": "The word “hour” is common in daily English.",
+    "exampleChinese": "“hour”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 220,
+    "word": "include",
+    "chinese": "包括",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "include + 常见表达",
+      "用 include 造句"
+    ],
+    "example": "I often use “include” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“include”这个词。"
+  },
+  {
+    "id": 221,
+    "word": "information",
+    "chinese": "信息",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "information + 常见表达",
+      "用 information 造句"
+    ],
+    "example": "The word “information” is common in daily English.",
+    "exampleChinese": "“information”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 222,
+    "word": "internet",
+    "chinese": "互联网",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "internet + 常见表达",
+      "用 internet 造句"
+    ],
+    "example": "The word “internet” is common in daily English.",
+    "exampleChinese": "“internet”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 223,
+    "word": "kind",
+    "chinese": "种类；友善的",
+    "partOfSpeech": "名词/形容词",
+    "level": "A2",
+    "collocations": [
+      "kind + 常见表达",
+      "用 kind 造句"
+    ],
+    "example": "“kind” is a useful word for daily English.",
+    "exampleChinese": "“kind”是日常英语中很实用的词。"
+  },
+  {
+    "id": 224,
+    "word": "language",
+    "chinese": "语言",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "language + 常见表达",
+      "用 language 造句"
+    ],
+    "example": "The word “language” is common in daily English.",
+    "exampleChinese": "“language”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 225,
+    "word": "later",
+    "chinese": "稍后",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "later + 常见表达",
+      "用 later 造句"
+    ],
+    "example": "You will often see “later” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“later”。"
+  },
+  {
+    "id": 226,
+    "word": "listen",
+    "chinese": "听",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "listen + 常见表达",
+      "用 listen 造句"
+    ],
+    "example": "I often use “listen” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“listen”这个词。"
+  },
+  {
+    "id": 227,
+    "word": "maybe",
+    "chinese": "也许",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "maybe + 常见表达",
+      "用 maybe 造句"
+    ],
+    "example": "You will often see “maybe” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“maybe”。"
+  },
+  {
+    "id": 228,
+    "word": "mean",
+    "chinese": "意思是",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "mean + 常见表达",
+      "用 mean 造句"
+    ],
+    "example": "I often use “mean” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“mean”这个词。"
+  },
+  {
+    "id": 229,
+    "word": "message",
+    "chinese": "消息",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "message + 常见表达",
+      "用 message 造句"
+    ],
+    "example": "The word “message” is common in daily English.",
+    "exampleChinese": "“message”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 230,
+    "word": "minute",
+    "chinese": "分钟",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "minute + 常见表达",
+      "用 minute 造句"
+    ],
+    "example": "The word “minute” is common in daily English.",
+    "exampleChinese": "“minute”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 231,
+    "word": "must",
+    "chinese": "必须",
+    "partOfSpeech": "情态动词",
+    "level": "A2",
+    "collocations": [
+      "must + 常见表达",
+      "用 must 造句"
+    ],
+    "example": "We must keep it simple.",
+    "exampleChinese": "我们必须让它保持简单。"
+  },
+  {
+    "id": 232,
+    "word": "online",
+    "chinese": "在线的",
+    "partOfSpeech": "形容词/副词",
+    "level": "A2",
+    "collocations": [
+      "online + 常见表达",
+      "用 online 造句"
+    ],
+    "example": "“online” is a useful word for daily English.",
+    "exampleChinese": "“online”是日常英语中很实用的词。"
+  },
+  {
+    "id": 233,
+    "word": "order",
+    "chinese": "点单；订单",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "order + 常见表达",
+      "用 order 造句"
+    ],
+    "example": "I often use “order” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“order”这个词。"
+  },
+  {
+    "id": 234,
+    "word": "own",
+    "chinese": "自己的；拥有",
+    "partOfSpeech": "形容词/动词",
+    "level": "A2",
+    "collocations": [
+      "own + 常见表达",
+      "用 own 造句"
+    ],
+    "example": "I often use “own” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“own”这个词。"
+  },
+  {
+    "id": 235,
+    "word": "pay",
+    "chinese": "付款",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "pay + 常见表达",
+      "用 pay 造句"
+    ],
+    "example": "I often use “pay” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“pay”这个词。"
+  },
+  {
+    "id": 236,
+    "word": "phone",
+    "chinese": "手机；打电话",
+    "partOfSpeech": "名词/动词",
+    "level": "A2",
+    "collocations": [
+      "phone + 常见表达",
+      "用 phone 造句"
+    ],
+    "example": "I often use “phone” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“phone”这个词。"
+  },
+  {
+    "id": 237,
+    "word": "possible",
+    "chinese": "可能的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "possible + 常见表达",
+      "用 possible 造句"
+    ],
+    "example": "“possible” is a useful word for daily English.",
+    "exampleChinese": "“possible”是日常英语中很实用的词。"
+  },
+  {
+    "id": 238,
+    "word": "price",
+    "chinese": "价格",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "price + 常见表达",
+      "用 price 造句"
+    ],
+    "example": "The word “price” is common in daily English.",
+    "exampleChinese": "“price”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 239,
+    "word": "ready",
+    "chinese": "准备好的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "ready + 常见表达",
+      "用 ready 造句"
+    ],
+    "example": "“ready” is a useful word for daily English.",
+    "exampleChinese": "“ready”是日常英语中很实用的词。"
+  },
+  {
+    "id": 240,
+    "word": "remember",
+    "chinese": "记得",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "remember + 常见表达",
+      "用 remember 造句"
+    ],
+    "example": "I often use “remember” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“remember”这个词。"
+  },
+  {
+    "id": 241,
+    "word": "run",
+    "chinese": "跑；运行",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "run + 常见表达",
+      "用 run 造句"
+    ],
+    "example": "I often use “run” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“run”这个词。"
+  },
+  {
+    "id": 242,
+    "word": "send",
+    "chinese": "发送",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "send + 常见表达",
+      "用 send 造句"
+    ],
+    "example": "I often use “send” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“send”这个词。"
+  },
+  {
+    "id": 243,
+    "word": "service",
+    "chinese": "服务",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "service + 常见表达",
+      "用 service 造句"
+    ],
+    "example": "The word “service” is common in daily English.",
+    "exampleChinese": "“service”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 244,
+    "word": "share",
+    "chinese": "分享；份额",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "share an idea",
+      "share online"
+    ],
+    "example": "I often use “share” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“share”这个词。"
+  },
+  {
+    "id": 245,
+    "word": "show",
+    "chinese": "展示；节目",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "show + 常见表达",
+      "用 show 造句"
+    ],
+    "example": "I often use “show” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“show”这个词。"
+  },
+  {
+    "id": 246,
+    "word": "someone",
+    "chinese": "某人",
+    "partOfSpeech": "代词",
+    "level": "A2",
+    "collocations": [
+      "someone + 常见表达",
+      "用 someone 造句"
+    ],
+    "example": "You will often see “someone” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“someone”。"
+  },
+  {
+    "id": 247,
+    "word": "soon",
+    "chinese": "很快",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "soon + 常见表达",
+      "用 soon 造句"
+    ],
+    "example": "You will often see “soon” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“soon”。"
+  },
+  {
+    "id": 248,
+    "word": "stay",
+    "chinese": "停留；保持",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "stay + 常见表达",
+      "用 stay 造句"
+    ],
+    "example": "I often use “stay” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“stay”这个词。"
+  },
+  {
+    "id": 249,
+    "word": "study",
+    "chinese": "学习；研究",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "study + 常见表达",
+      "用 study 造句"
+    ],
+    "example": "I often use “study” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“study”这个词。"
+  },
+  {
+    "id": 250,
+    "word": "sure",
+    "chinese": "确定的",
+    "partOfSpeech": "形容词",
+    "level": "A2",
+    "collocations": [
+      "sure + 常见表达",
+      "用 sure 造句"
+    ],
+    "example": "“sure” is a useful word for daily English.",
+    "exampleChinese": "“sure”是日常英语中很实用的词。"
+  },
+  {
+    "id": 251,
+    "word": "system",
+    "chinese": "系统",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "system + 常见表达",
+      "用 system 造句"
+    ],
+    "example": "The word “system” is common in daily English.",
+    "exampleChinese": "“system”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 252,
+    "word": "together",
+    "chinese": "一起",
+    "partOfSpeech": "副词",
+    "level": "A2",
+    "collocations": [
+      "together + 常见表达",
+      "用 together 造句"
+    ],
+    "example": "You will often see “together” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“together”。"
+  },
+  {
+    "id": 253,
+    "word": "travel",
+    "chinese": "旅行",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "travel + 常见表达",
+      "用 travel 造句"
+    ],
+    "example": "I often use “travel” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“travel”这个词。"
+  },
+  {
+    "id": 254,
+    "word": "turn",
+    "chinese": "转动；轮次",
+    "partOfSpeech": "动词/名词",
+    "level": "A2",
+    "collocations": [
+      "turn + 常见表达",
+      "用 turn 造句"
+    ],
+    "example": "I often use “turn” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“turn”这个词。"
+  },
+  {
+    "id": 255,
+    "word": "understand",
+    "chinese": "理解",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "understand + 常见表达",
+      "用 understand 造句"
+    ],
+    "example": "I often use “understand” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“understand”这个词。"
+  },
+  {
+    "id": 256,
+    "word": "until",
+    "chinese": "直到",
+    "partOfSpeech": "介词/连词",
+    "level": "A2",
+    "collocations": [
+      "until + 常见表达",
+      "用 until 造句"
+    ],
+    "example": "You will often see “until” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“until”。"
+  },
+  {
+    "id": 257,
+    "word": "video",
+    "chinese": "视频",
+    "partOfSpeech": "名词",
+    "level": "A2",
+    "collocations": [
+      "video + 常见表达",
+      "用 video 造句"
+    ],
+    "example": "The word “video” is common in daily English.",
+    "exampleChinese": "“video”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 258,
+    "word": "visit",
+    "chinese": "参观；拜访",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "visit + 常见表达",
+      "用 visit 造句"
+    ],
+    "example": "I often use “visit” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“visit”这个词。"
+  },
+  {
+    "id": 259,
+    "word": "without",
+    "chinese": "没有",
+    "partOfSpeech": "介词",
+    "level": "A2",
+    "collocations": [
+      "without + 常见表达",
+      "用 without 造句"
+    ],
+    "example": "You will often see “without” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“without”。"
+  },
+  {
+    "id": 260,
+    "word": "worry",
+    "chinese": "担心",
+    "partOfSpeech": "动词",
+    "level": "A2",
+    "collocations": [
+      "worry + 常见表达",
+      "用 worry 造句"
+    ],
+    "example": "I often use “worry” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“worry”这个词。"
+  },
+  {
+    "id": 261,
+    "word": "accept",
+    "chinese": "接受",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "accept + 常见表达",
+      "用 accept 造句"
+    ],
+    "example": "I often use “accept” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“accept”这个词。"
+  },
+  {
+    "id": 262,
+    "word": "allow",
+    "chinese": "允许",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "allow + 常见表达",
+      "用 allow 造句"
+    ],
+    "example": "I often use “allow” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“allow”这个词。"
+  },
+  {
+    "id": 263,
+    "word": "appear",
+    "chinese": "出现；似乎",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "appear + 常见表达",
+      "用 appear 造句"
+    ],
+    "example": "I often use “appear” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“appear”这个词。"
+  },
+  {
+    "id": 264,
+    "word": "apply",
+    "chinese": "申请；应用",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "apply + 常见表达",
+      "用 apply 造句"
+    ],
+    "example": "I often use “apply” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“apply”这个词。"
+  },
+  {
+    "id": 265,
+    "word": "avoid",
+    "chinese": "避免",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "avoid + 常见表达",
+      "用 avoid 造句"
+    ],
+    "example": "I often use “avoid” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“avoid”这个词。"
+  },
+  {
+    "id": 266,
+    "word": "compare",
+    "chinese": "比较",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "compare + 常见表达",
+      "用 compare 造句"
+    ],
+    "example": "I often use “compare” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“compare”这个词。"
+  },
+  {
+    "id": 267,
+    "word": "complete",
+    "chinese": "完成；完整的",
+    "partOfSpeech": "动词/形容词",
+    "level": "B1",
+    "collocations": [
+      "complete + 常见表达",
+      "用 complete 造句"
+    ],
+    "example": "I often use “complete” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“complete”这个词。"
+  },
+  {
+    "id": 268,
+    "word": "continue",
+    "chinese": "继续",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "continue + 常见表达",
+      "用 continue 造句"
+    ],
+    "example": "I often use “continue” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“continue”这个词。"
+  },
+  {
+    "id": 269,
+    "word": "control",
+    "chinese": "控制",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "control + 常见表达",
+      "用 control 造句"
+    ],
+    "example": "I often use “control” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“control”这个词。"
+  },
+  {
+    "id": 270,
+    "word": "develop",
+    "chinese": "发展；培养",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "develop + 常见表达",
+      "用 develop 造句"
+    ],
+    "example": "I often use “develop” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“develop”这个词。"
+  },
+  {
+    "id": 271,
+    "word": "effect",
+    "chinese": "影响；效果",
+    "partOfSpeech": "名词",
+    "level": "B1",
+    "collocations": [
+      "effect + 常见表达",
+      "用 effect 造句"
+    ],
+    "example": "The word “effect” is common in daily English.",
+    "exampleChinese": "“effect”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 272,
+    "word": "expect",
+    "chinese": "期待；预计",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "expect + 常见表达",
+      "用 expect 造句"
+    ],
+    "example": "I often use “expect” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“expect”这个词。"
+  },
+  {
+    "id": 273,
+    "word": "focus",
+    "chinese": "专注；重点",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "focus on",
+      "main focus"
+    ],
+    "example": "I often use “focus” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“focus”这个词。"
+  },
+  {
+    "id": 274,
+    "word": "future",
+    "chinese": "未来",
+    "partOfSpeech": "名词",
+    "level": "B1",
+    "collocations": [
+      "future + 常见表达",
+      "用 future 造句"
+    ],
+    "example": "The word “future” is common in daily English.",
+    "exampleChinese": "“future”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 275,
+    "word": "improve",
+    "chinese": "改善；提高",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "improve your English",
+      "improve over time"
+    ],
+    "example": "I often use “improve” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“improve”这个词。"
+  },
+  {
+    "id": 276,
+    "word": "instead",
+    "chinese": "代替；反而",
+    "partOfSpeech": "副词",
+    "level": "B1",
+    "collocations": [
+      "instead + 常见表达",
+      "用 instead 造句"
+    ],
+    "example": "You will often see “instead” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“instead”。"
+  },
+  {
+    "id": 277,
+    "word": "manage",
+    "chinese": "管理；设法做到",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "manage + 常见表达",
+      "用 manage 造句"
+    ],
+    "example": "I often use “manage” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“manage”这个词。"
+  },
+  {
+    "id": 278,
+    "word": "matter",
+    "chinese": "要紧；事情",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "matter + 常见表达",
+      "用 matter 造句"
+    ],
+    "example": "I often use “matter” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“matter”这个词。"
+  },
+  {
+    "id": 279,
+    "word": "notice",
+    "chinese": "注意到；通知",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "notice + 常见表达",
+      "用 notice 造句"
+    ],
+    "example": "I often use “notice” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“notice”这个词。"
+  },
+  {
+    "id": 280,
+    "word": "offer",
+    "chinese": "提供；提议",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "offer + 常见表达",
+      "用 offer 造句"
+    ],
+    "example": "I often use “offer” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“offer”这个词。"
+  },
+  {
+    "id": 281,
+    "word": "practice",
+    "chinese": "练习",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "practice English",
+      "daily practice"
+    ],
+    "example": "I often use “practice” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“practice”这个词。"
+  },
+  {
+    "id": 282,
+    "word": "prepare",
+    "chinese": "准备",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "prepare + 常见表达",
+      "用 prepare 造句"
+    ],
+    "example": "I often use “prepare” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“prepare”这个词。"
+  },
+  {
+    "id": 283,
+    "word": "probably",
+    "chinese": "很可能",
+    "partOfSpeech": "副词",
+    "level": "B1",
+    "collocations": [
+      "probably + 常见表达",
+      "用 probably 造句"
+    ],
+    "example": "You will often see “probably” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“probably”。"
+  },
+  {
+    "id": 284,
+    "word": "process",
+    "chinese": "过程；处理",
+    "partOfSpeech": "名词/动词",
+    "level": "B1",
+    "collocations": [
+      "process + 常见表达",
+      "用 process 造句"
+    ],
+    "example": "I often use “process” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“process”这个词。"
+  },
+  {
+    "id": 285,
+    "word": "provide",
+    "chinese": "提供",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "provide + 常见表达",
+      "用 provide 造句"
+    ],
+    "example": "I often use “provide” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“provide”这个词。"
+  },
+  {
+    "id": 286,
+    "word": "reason",
+    "chinese": "原因",
+    "partOfSpeech": "名词",
+    "level": "B1",
+    "collocations": [
+      "reason + 常见表达",
+      "用 reason 造句"
+    ],
+    "example": "The word “reason” is common in daily English.",
+    "exampleChinese": "“reason”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 287,
+    "word": "receive",
+    "chinese": "收到",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "receive + 常见表达",
+      "用 receive 造句"
+    ],
+    "example": "I often use “receive” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“receive”这个词。"
+  },
+  {
+    "id": 288,
+    "word": "result",
+    "chinese": "结果",
+    "partOfSpeech": "名词",
+    "level": "B1",
+    "collocations": [
+      "result + 常见表达",
+      "用 result 造句"
+    ],
+    "example": "The word “result” is common in daily English.",
+    "exampleChinese": "“result”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 289,
+    "word": "save",
+    "chinese": "保存；节省",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "save + 常见表达",
+      "用 save 造句"
+    ],
+    "example": "I often use “save” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“save”这个词。"
+  },
+  {
+    "id": 290,
+    "word": "simple",
+    "chinese": "简单的",
+    "partOfSpeech": "形容词",
+    "level": "B1",
+    "collocations": [
+      "simple + 常见表达",
+      "用 simple 造句"
+    ],
+    "example": "“simple” is a useful word for daily English.",
+    "exampleChinese": "“simple”是日常英语中很实用的词。"
+  },
+  {
+    "id": 291,
+    "word": "solve",
+    "chinese": "解决",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "solve + 常见表达",
+      "用 solve 造句"
+    ],
+    "example": "I often use “solve” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“solve”这个词。"
+  },
+  {
+    "id": 292,
+    "word": "support",
+    "chinese": "支持",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "support + 常见表达",
+      "用 support 造句"
+    ],
+    "example": "I often use “support” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“support”这个词。"
+  },
+  {
+    "id": 293,
+    "word": "though",
+    "chinese": "虽然；不过",
+    "partOfSpeech": "连词/副词",
+    "level": "B1",
+    "collocations": [
+      "though + 常见表达",
+      "用 though 造句"
+    ],
+    "example": "You will often see “though” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“though”。"
+  },
+  {
+    "id": 294,
+    "word": "value",
+    "chinese": "价值；重视",
+    "partOfSpeech": "名词/动词",
+    "level": "B1",
+    "collocations": [
+      "value + 常见表达",
+      "用 value 造句"
+    ],
+    "example": "I often use “value” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“value”这个词。"
+  },
+  {
+    "id": 295,
+    "word": "website",
+    "chinese": "网站",
+    "partOfSpeech": "名词",
+    "level": "B1",
+    "collocations": [
+      "website + 常见表达",
+      "用 website 造句"
+    ],
+    "example": "The word “website” is common in daily English.",
+    "exampleChinese": "“website”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 296,
+    "word": "whether",
+    "chinese": "是否",
+    "partOfSpeech": "连词",
+    "level": "B1",
+    "collocations": [
+      "whether + 常见表达",
+      "用 whether 造句"
+    ],
+    "example": "You will often see “whether” in simple English.",
+    "exampleChinese": "你会经常在简单英语中看到“whether”。"
+  },
+  {
+    "id": 297,
+    "word": "connect",
+    "chinese": "连接；联系",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "connect + 常见表达",
+      "用 connect 造句"
+    ],
+    "example": "I often use “connect” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“connect”这个词。"
+  },
+  {
+    "id": 298,
+    "word": "describe",
+    "chinese": "描述",
+    "partOfSpeech": "动词",
+    "level": "B1",
+    "collocations": [
+      "describe + 常见表达",
+      "用 describe 造句"
+    ],
+    "example": "I often use “describe” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“describe”这个词。"
+  },
+  {
+    "id": 299,
+    "word": "goal",
+    "chinese": "目标",
+    "partOfSpeech": "名词",
+    "level": "B1",
+    "collocations": [
+      "goal + 常见表达",
+      "用 goal 造句"
+    ],
+    "example": "The word “goal” is common in daily English.",
+    "exampleChinese": "“goal”这个词在日常英语中很常见。"
+  },
+  {
+    "id": 300,
+    "word": "record",
+    "chinese": "记录；录制",
+    "partOfSpeech": "动词/名词",
+    "level": "B1",
+    "collocations": [
+      "record + 常见表达",
+      "用 record 造句"
+    ],
+    "example": "I often use “record” when I speak English.",
+    "exampleChinese": "我说英语时经常使用“record”这个词。"
+  }
+]

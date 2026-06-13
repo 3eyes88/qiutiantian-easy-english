@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import readings from '../data/readings.json';
+---
+<BaseLayout title="分级阅读">
+  <PageHero eyebrow="Easy Readings" title="分级阅读" description="读懂比查懂更重要。用简单自然的短文，在上下文中熟悉核心词。" count="10 · Level 1" />
+  <section class="content-section"><div class="container reading-list">
+    {readings.map((item) => <details class="reading-card" open={item.id === 1}>
+      <summary><span class="reading-num">{String(item.id).padStart(2,'0')}</span><div><small>{item.level}</small><h2>{item.title}</h2><div class="keyword-row">{item.keywords.map(keyword => <span>{keyword}</span>)}</div></div><b>＋</b></summary>
+      <div class="reading-body"><div><small>English</small><p>{item.english}</p></div><div class="translation"><small>中文翻译</small><p>{item.chinese}</p></div></div>
+    </details>)}
+  </div></section>
+</BaseLayout>

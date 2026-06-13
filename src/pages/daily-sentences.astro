@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import sentences from '../data/daily-sentences.json';
+const categories = [...new Set(sentences.map((item) => item.category))];
+---
+<BaseLayout title="高频口语">
+  <PageHero eyebrow="Daily Sentences · American English" title="高频口语" description="先掌握真实场景里反复出现的句子，再替换其中的关键词。" count="100 sentences" />
+  <section class="content-section"><div class="container">
+    <div class="filter-bar stacked"><input id="sentence-filter" type="search" placeholder="搜索中文或英文句子…" /><div class="filter-chips" id="category-filter"><button class="active" data-category="all">全部场景</button>{categories.map((category) => <button data-category={category}>{category}</button>)}</div><span id="result-count">{sentences.length} 句</span></div>
+    <div class="sentence-grid">
+      {sentences.map((item) => <article class="sentence-card" data-category={item.category} data-search={`${item.english} ${item.chinese} ${item.alternative}`.toLowerCase()}>
+        <div class="sentence-meta"><span>{item.category}</span><small>{String(item.id).padStart(3,'0')}</small></div><h2>{item.english}</h2><p>{item.chinese}</p><div class="alternative"><small>也可以说</small><strong>{item.alternative}</strong></div>
+      </article>)}
+    </div>
+    <div class="empty-state" id="empty-state" hidden>没有找到匹配的口语。</div>
+  </div></section>
+  <script is:inline>
+    const input = document.querySelector('#sentence-filter'); const cards = [...document.querySelectorAll('.sentence-card')]; let category = 'all';
+    function filter() { const q = input.value.trim().toLowerCase(); let shown=0; cards.forEach(card=>{const show=(!q||card.dataset.search.includes(q))&&(category==='all'||card.dataset.category===category);card.hidden=!show;if(show)shown++;});document.querySelector('#result-count').textContent=`${shown} 句`;document.querySelector('#empty-state').hidden=shown>0;}
+    input.addEventListener('input',filter); document.querySelector('#category-filter').addEventListener('click',e=>{if(!e.target.matches('button'))return;document.querySelectorAll('#category-filter button').forEach(b=>b.classList.remove('active'));e.target.classList.add('active');category=e.target.dataset.category;filter();});
+  </script>
+</BaseLayout>

@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "chinese": "我很焦虑",
+    "complex": "I am experiencing anxiety.",
+    "simple": "I feel worried.",
+    "reason": "日常口语中更直接，也更容易让对方理解。",
+    "scene": "表达情绪"
+  },
+  {
+    "id": 2,
+    "chinese": "我筋疲力尽",
+    "complex": "I am completely exhausted.",
+    "simple": "I am very tired.",
+    "reason": "tired 更高频，已经足够表达大部分日常疲惫。",
+    "scene": "下班后"
+  },
+  {
+    "id": 3,
+    "chinese": "我对此感到困惑",
+    "complex": "I am confused regarding this matter.",
+    "simple": "I do not understand this.",
+    "reason": "直接说不理解，比抽象名词更清楚。",
+    "scene": "学习或工作"
+  },
+  {
+    "id": 4,
+    "chinese": "请稍等片刻",
+    "complex": "Please wait for a brief moment.",
+    "simple": "Please wait a minute.",
+    "reason": "wait a minute 是高频固定表达。",
+    "scene": "服务场景"
+  },
+  {
+    "id": 5,
+    "chinese": "我会考虑一下",
+    "complex": "I will take it into consideration.",
+    "simple": "I will think about it.",
+    "reason": "think about 是自然、通用的口语搭配。",
+    "scene": "做决定"
+  },
+  {
+    "id": 6,
+    "chinese": "我不同意这个观点",
+    "complex": "I am not in agreement with this opinion.",
+    "simple": "I do not agree with this.",
+    "reason": "使用动词 agree，比名词结构短而自然。",
+    "scene": "讨论"
+  },
+  {
+    "id": 7,
+    "chinese": "这个价格超出预算",
+    "complex": "The price exceeds my budget.",
+    "simple": "It costs too much for me.",
+    "reason": "用 cost 和 too much 更口语化。",
+    "scene": "购物"
+  },
+  {
+    "id": 8,
+    "chinese": "请提供更多信息",
+    "complex": "Please provide additional information.",
+    "simple": "Please tell me more.",
+    "reason": "tell me more 简单、友好、自然。",
+    "scene": "询问"
+  },
+  {
+    "id": 9,
+    "chinese": "这个问题很复杂",
+    "complex": "This issue is highly complicated.",
+    "simple": "This problem is not easy.",
+    "reason": "使用常见词 problem 和 easy。",
+    "scene": "工作讨论"
+  },
+  {
+    "id": 10,
+    "chinese": "我们需要立即行动",
+    "complex": "We need to take immediate action.",
+    "simple": "We need to do something now.",
+    "reason": "用 do something now 更直接。",
+    "scene": "紧急情况"
+  },
+  {
+    "id": 11,
+    "chinese": "我无法参加会议",
+    "complex": "I will be unable to attend the meeting.",
+    "simple": "I cannot join the meeting.",
+    "reason": "join 是常见口语动词。",
+    "scene": "工作"
+  },
+  {
+    "id": 12,
+    "chinese": "这取决于具体情况",
+    "complex": "It is dependent upon the circumstances.",
+    "simple": "It depends.",
+    "reason": "It depends 已能完整表达核心意思。",
+    "scene": "回答问题"
+  },
+  {
+    "id": 13,
+    "chinese": "我没有足够时间",
+    "complex": "I have insufficient time.",
+    "simple": "I do not have enough time.",
+    "reason": "enough 是高频且自然的表达。",
+    "scene": "时间管理"
+  },
+  {
+    "id": 14,
+    "chinese": "我很期待见到你",
+    "complex": "I am looking forward to encountering you.",
+    "simple": "I cannot wait to see you.",
+    "reason": "更像朋友之间真实会说的话。",
+    "scene": "社交"
+  },
+  {
+    "id": 15,
+    "chinese": "请保持联系",
+    "complex": "Please maintain communication with me.",
+    "simple": "Please keep in touch.",
+    "reason": "keep in touch 是固定口语表达。",
+    "scene": "告别"
+  },
+  {
+    "id": 16,
+    "chinese": "我犯了一个错误",
+    "complex": "I committed an error.",
+    "simple": "I made a mistake.",
+    "reason": "make a mistake 是最常见的搭配。",
+    "scene": "道歉"
+  },
+  {
+    "id": 17,
+    "chinese": "这让我很失望",
+    "complex": "This causes me great disappointment.",
+    "simple": "This makes me sad.",
+    "reason": "简单动词 make 能清楚表达影响。",
+    "scene": "情绪表达"
+  },
+  {
+    "id": 18,
+    "chinese": "我们取得了进展",
+    "complex": "We have achieved significant progress.",
+    "simple": "We are doing better now.",
+    "reason": "更适合轻松的日常沟通。",
+    "scene": "复盘"
+  },
+  {
+    "id": 19,
+    "chinese": "我需要你的协助",
+    "complex": "I require your assistance.",
+    "simple": "I need your help.",
+    "reason": "need help 比 require assistance 常用得多。",
+    "scene": "求助"
+  },
+  {
+    "id": 20,
+    "chinese": "请确认你收到了",
+    "complex": "Please acknowledge receipt.",
+    "simple": "Please tell me when you get it.",
+    "reason": "具体说明动作，对非母语者也更清楚。",
+    "scene": "发送文件"
+  },
+  {
+    "id": 21,
+    "chinese": "我会尽快回复",
+    "complex": "I will respond at my earliest convenience.",
+    "simple": "I will get back to you soon.",
+    "reason": "get back to you 是自然职场口语。",
+    "scene": "工作消息"
+  },
+  {
+    "id": 22,
+    "chinese": "我们需要重新安排",
+    "complex": "We need to reschedule the arrangement.",
+    "simple": "We need to change the time.",
+    "reason": "change the time 简单且不会造成误解。",
+    "scene": "约时间"
+  },
+  {
+    "id": 23,
+    "chinese": "我对此不确定",
+    "complex": "I possess uncertainty about this.",
+    "simple": "I am not sure about this.",
+    "reason": "not sure 是最常见表达。",
+    "scene": "讨论"
+  },
+  {
+    "id": 24,
+    "chinese": "这个方法有效",
+    "complex": "This method is highly effective.",
+    "simple": "This works well.",
+    "reason": "works well 简短自然。",
+    "scene": "评价方法"
+  },
+  {
+    "id": 25,
+    "chinese": "这不值得",
+    "complex": "This is not worthwhile.",
+    "simple": "It is not worth it.",
+    "reason": "not worth it 是常用固定表达。",
+    "scene": "做选择"
+  },
+  {
+    "id": 26,
+    "chinese": "让我来处理",
+    "complex": "Allow me to handle this matter.",
+    "simple": "Let me take care of it.",
+    "reason": "take care of it 口语自然。",
+    "scene": "主动帮忙"
+  },
+  {
+    "id": 27,
+    "chinese": "不要误会我",
+    "complex": "Please do not misunderstand my intention.",
+    "simple": "Do not get me wrong.",
+    "reason": "固定口语表达，语气自然。",
+    "scene": "澄清"
+  },
+  {
+    "id": 28,
+    "chinese": "我完全理解",
+    "complex": "I have a comprehensive understanding.",
+    "simple": "I understand.",
+    "reason": "没有必要增加抽象名词。",
+    "scene": "回应"
+  },
+  {
+    "id": 29,
+    "chinese": "我无能为力",
+    "complex": "There is nothing within my capability.",
+    "simple": "There is nothing I can do.",
+    "reason": "高频词组合，意思清楚。",
+    "scene": "解释限制"
+  },
+  {
+    "id": 30,
+    "chinese": "我们保持简单吧",
+    "complex": "Let us avoid unnecessary complexity.",
+    "simple": "Let us keep it simple.",
+    "reason": "直接表达核心行动。",
+    "scene": "团队协作"
+  },
+  {
+    "id": 31,
+    "chinese": "这让我想起一件事",
+    "complex": "This brings a matter to my recollection.",
+    "simple": "That reminds me of something.",
+    "reason": "remind me of 是自然搭配。",
+    "scene": "聊天"
+  },
+  {
+    "id": 32,
+    "chinese": "我不是故意的",
+    "complex": "It was not my intention.",
+    "simple": "I did not mean to do that.",
+    "reason": "用动作说明更真诚直接。",
+    "scene": "道歉"
+  },
+  {
+    "id": 33,
+    "chinese": "请随意",
+    "complex": "Please proceed according to your preference.",
+    "simple": "Do what you like.",
+    "reason": "简单词即可表达选择自由。",
+    "scene": "日常交流"
+  },
+  {
+    "id": 34,
+    "chinese": "我赶时间",
+    "complex": "I am currently under time pressure.",
+    "simple": "I am in a hurry.",
+    "reason": "in a hurry 是高频固定表达。",
+    "scene": "出行"
+  },
+  {
+    "id": 35,
+    "chinese": "这说得通",
+    "complex": "This is logically coherent.",
+    "simple": "That makes sense.",
+    "reason": "口语中最常见的认可表达。",
+    "scene": "讨论"
+  },
+  {
+    "id": 36,
+    "chinese": "没什么大不了",
+    "complex": "This is not a matter of significance.",
+    "simple": "It is not a big deal.",
+    "reason": "自然安慰用语。",
+    "scene": "安慰"
+  },
+  {
+    "id": 37,
+    "chinese": "我会想办法的",
+    "complex": "I will identify a suitable solution.",
+    "simple": "I will find a way.",
+    "reason": "find a way 简单有力。",
+    "scene": "解决问题"
+  },
+  {
+    "id": 38,
+    "chinese": "我们意见一致",
+    "complex": "Our perspectives are aligned.",
+    "simple": "We agree.",
+    "reason": "一个常用动词足够表达。",
+    "scene": "工作讨论"
+  },
+  {
+    "id": 39,
+    "chinese": "我最近很忙",
+    "complex": "I have been occupied recently.",
+    "simple": "I have been busy lately.",
+    "reason": "busy 是最自然的日常词。",
+    "scene": "寒暄"
+  },
+  {
+    "id": 40,
+    "chinese": "我需要休息一下",
+    "complex": "I require a period of rest.",
+    "simple": "I need a break.",
+    "reason": "need a break 是常见搭配。",
+    "scene": "工作学习"
+  },
+  {
+    "id": 41,
+    "chinese": "请说重点",
+    "complex": "Please communicate the essential information.",
+    "simple": "Please get to the point.",
+    "reason": "固定表达，直接清楚。",
+    "scene": "会议"
+  },
+  {
+    "id": 42,
+    "chinese": "我支持你的决定",
+    "complex": "I am supportive of your decision.",
+    "simple": "I support your choice.",
+    "reason": "使用动词 support 更简洁。",
+    "scene": "鼓励"
+  },
+  {
+    "id": 43,
+    "chinese": "我会准时到",
+    "complex": "I will arrive punctually.",
+    "simple": "I will be there on time.",
+    "reason": "on time 更常见，也更容易使用。",
+    "scene": "约会"
+  },
+  {
+    "id": 44,
+    "chinese": "这不是我的强项",
+    "complex": "This is not an area of my expertise.",
+    "simple": "I am not very good at this.",
+    "reason": "用 good at 直白表达能力。",
+    "scene": "自我介绍"
+  },
+  {
+    "id": 45,
+    "chinese": "情况正在好转",
+    "complex": "The situation is demonstrating improvement.",
+    "simple": "Things are getting better.",
+    "reason": "get better 是核心高频搭配。",
+    "scene": "近况"
+  },
+  {
+    "id": 46,
+    "chinese": "我不想打扰你",
+    "complex": "I do not wish to cause a disturbance.",
+    "simple": "I do not want to bother you.",
+    "reason": "自然礼貌的日常表达。",
+    "scene": "请求前"
+  },
+  {
+    "id": 47,
+    "chinese": "你能具体一点吗",
+    "complex": "Could you provide greater specificity?",
+    "simple": "Can you be more clear?",
+    "reason": "用 clear 表达更易理解。",
+    "scene": "澄清"
+  },
+  {
+    "id": 48,
+    "chinese": "我会记住的",
+    "complex": "I will retain this information.",
+    "simple": "I will remember that.",
+    "reason": "remember 是日常高频词。",
+    "scene": "回应提醒"
+  },
+  {
+    "id": 49,
+    "chinese": "这不是重点",
+    "complex": "This is not the primary consideration.",
+    "simple": "That is not the point.",
+    "reason": "not the point 简短自然。",
+    "scene": "讨论"
+  },
+  {
+    "id": 50,
+    "chinese": "我们一步一步来",
+    "complex": "Let us proceed in a gradual manner.",
+    "simple": "Let us take it step by step.",
+    "reason": "常用固定表达，语气平稳。",
+    "scene": "学习或项目"
+  }
+]

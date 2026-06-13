@@ -1,0 +1,21 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  description: string;
+  count?: string;
+}
+const { eyebrow, title, description, count } = Astro.props;
+---
+<section class="page-hero">
+  <div class="container">
+    <div class="eyebrow">{eyebrow}</div>
+    <div class="page-title-row">
+      <div>
+        <h1>{title}</h1>
+        <p>{description}</p>
+      </div>
+      {count && <div class="count-badge">{count}</div>}
+    </div>
+  </div>
+</section>

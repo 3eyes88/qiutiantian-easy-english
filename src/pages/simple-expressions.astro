@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import expressions from '../data/expressions.json';
+---
+<BaseLayout title="简单表达">
+  <PageHero eyebrow="Say It Simply" title="简单表达" description="不必先学会难词。把书面、复杂的英语，换成日常真正会说的话。" count="50 expressions" />
+  <section class="content-section"><div class="container">
+    <div class="filter-bar"><input id="expression-filter" type="search" placeholder="搜索中文或英文表达…" /><span id="result-count">{expressions.length} 条表达</span></div>
+    <div class="expression-list">
+      {expressions.map((item) => <article class="expression-card" data-search={`${item.chinese} ${item.complex} ${item.simple} ${item.scene}`.toLowerCase()}>
+        <div class="expression-intro"><span>{String(item.id).padStart(2,'0')}</span><div><small>{item.scene}</small><h2>{item.chinese}</h2></div></div>
+        <div class="compare-grid"><div class="not-recommended"><small>不推荐 · 太复杂</small><p>{item.complex}</p></div><div class="recommended"><small>推荐 · 简单自然</small><p>{item.simple}</p></div></div>
+        <p class="reason"><strong>为什么：</strong>{item.reason}</p>
+      </article>)}
+    </div>
+    <div class="empty-state" id="empty-state" hidden>没有找到匹配的表达。</div>
+  </div></section>
+  <script is:inline>
+    const input = document.querySelector('#expression-filter');
+    const cards = [...document.querySelectorAll('.expression-card')];
+    const count = document.querySelector('#result-count');
+    input.addEventListener('input', () => {
+      const query = input.value.trim().toLowerCase(); let shown = 0;
+      cards.forEach(card => { const show = !query || card.dataset.search.includes(query); card.hidden = !show; if(show) shown++; });
+      count.textContent = `${shown} 条表达`; document.querySelector('#empty-state').hidden = shown > 0;
+    });
+  </script>
+</BaseLayout>

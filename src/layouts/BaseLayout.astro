@@ -1,0 +1,69 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = '邱天天 简单英语',
+  description = '用 2000 个高频英语词，把复杂中文说成简单自然的英语。',
+} = Astro.props;
+const currentPath = Astro.url.pathname;
+const nav = [
+  ['/', '首页'],
+  ['/words', '核心词表'],
+  ['/simple-expressions', '简单表达'],
+  ['/daily-sentences', '高频口语'],
+  ['/readings', '分级阅读'],
+  ['/about', '关于'],
+];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f5ef" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title === '邱天天 简单英语' ? title : `${title} | 邱天天 简单英语`}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark">Q</span>
+          <span><strong>邱天天 简单英语</strong><small>qiutiantian Easy English</small></span>
+        </a>
+        <nav aria-label="主导航">
+          {nav.map(([href, label]) => <a class:list={{ active: currentPath === href }} href={href}>{label}</a>)}
+        </nav>
+        <a class="search-link" href="/search" aria-label="站内搜索">搜索 <kbd>/</kbd></a>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <div><strong>邱天天 简单英语</strong><p>先用简单英语，把话说出来。</p></div>
+        <div class="footer-links">
+          <a href="/words">从 300 词开始</a>
+          <a href="/search">站内搜索</a>
+          <a href="/about">关于本站</a>
+        </div>
+      </div>
+    </footer>
+    <script is:inline>
+      document.addEventListener('keydown', (event) => {
+        if (event.key === '/' && !['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) {
+          event.preventDefault();
+          window.location.href = '/search';
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "category": "打招呼",
+    "english": "How are you doing?",
+    "chinese": "你最近怎么样？",
+    "scene": "打招呼",
+    "alternative": "How is it going?"
+  },
+  {
+    "id": 2,
+    "category": "打招呼",
+    "english": "Good to see you.",
+    "chinese": "很高兴见到你。",
+    "scene": "打招呼",
+    "alternative": "Nice to see you."
+  },
+  {
+    "id": 3,
+    "category": "打招呼",
+    "english": "What have you been up to?",
+    "chinese": "你最近在忙什么？",
+    "scene": "打招呼",
+    "alternative": "What is new?"
+  },
+  {
+    "id": 4,
+    "category": "打招呼",
+    "english": "It has been a while.",
+    "chinese": "好久不见。",
+    "scene": "打招呼",
+    "alternative": "Long time no see."
+  },
+  {
+    "id": 5,
+    "category": "打招呼",
+    "english": "How is your day going?",
+    "chinese": "你今天过得怎么样？",
+    "scene": "打招呼",
+    "alternative": "How is your day?"
+  },
+  {
+    "id": 6,
+    "category": "打招呼",
+    "english": "Have a good one.",
+    "chinese": "祝你今天愉快。",
+    "scene": "打招呼",
+    "alternative": "Have a great day."
+  },
+  {
+    "id": 7,
+    "category": "打招呼",
+    "english": "See you around.",
+    "chinese": "回头见。",
+    "scene": "打招呼",
+    "alternative": "See you later."
+  },
+  {
+    "id": 8,
+    "category": "打招呼",
+    "english": "Take care.",
+    "chinese": "保重。",
+    "scene": "打招呼",
+    "alternative": "Have a safe trip."
+  },
+  {
+    "id": 9,
+    "category": "打招呼",
+    "english": "Thanks for coming.",
+    "chinese": "谢谢你来。",
+    "scene": "打招呼",
+    "alternative": "Glad you came."
+  },
+  {
+    "id": 10,
+    "category": "打招呼",
+    "english": "Welcome back.",
+    "chinese": "欢迎回来。",
+    "scene": "打招呼",
+    "alternative": "Good to have you back."
+  },
+  {
+    "id": 11,
+    "category": "打招呼",
+    "english": "How was your weekend?",
+    "chinese": "你周末过得怎么样？",
+    "scene": "打招呼",
+    "alternative": "Did you have a good weekend?"
+  },
+  {
+    "id": 12,
+    "category": "打招呼",
+    "english": "I am glad you are here.",
+    "chinese": "很高兴你来了。",
+    "scene": "打招呼",
+    "alternative": "Good to have you here."
+  },
+  {
+    "id": 13,
+    "category": "购物",
+    "english": "How much is this?",
+    "chinese": "这个多少钱？",
+    "scene": "购物",
+    "alternative": "What does this cost?"
+  },
+  {
+    "id": 14,
+    "category": "购物",
+    "english": "Do you have this in a larger size?",
+    "chinese": "有更大一码吗？",
+    "scene": "购物",
+    "alternative": "Is there a larger one?"
+  },
+  {
+    "id": 15,
+    "category": "购物",
+    "english": "I am just looking.",
+    "chinese": "我只是看看。",
+    "scene": "购物",
+    "alternative": "I am looking around."
+  },
+  {
+    "id": 16,
+    "category": "购物",
+    "english": "Can I try this on?",
+    "chinese": "我可以试穿吗？",
+    "scene": "购物",
+    "alternative": "May I try it on?"
+  },
+  {
+    "id": 17,
+    "category": "购物",
+    "english": "I will take it.",
+    "chinese": "我要这个。",
+    "scene": "购物",
+    "alternative": "I would like to buy this."
+  },
+  {
+    "id": 18,
+    "category": "购物",
+    "english": "Can I pay by card?",
+    "chinese": "可以刷卡吗？",
+    "scene": "购物",
+    "alternative": "Do you take cards?"
+  },
+  {
+    "id": 19,
+    "category": "购物",
+    "english": "Do you have anything cheaper?",
+    "chinese": "有便宜一点的吗？",
+    "scene": "购物",
+    "alternative": "Is there a cheaper one?"
+  },
+  {
+    "id": 20,
+    "category": "购物",
+    "english": "Where can I find this?",
+    "chinese": "我在哪里能找到这个？",
+    "scene": "购物",
+    "alternative": "Where is this?"
+  },
+  {
+    "id": 21,
+    "category": "购物",
+    "english": "Can I return this?",
+    "chinese": "这个可以退吗？",
+    "scene": "购物",
+    "alternative": "Can I bring this back?"
+  },
+  {
+    "id": 22,
+    "category": "购物",
+    "english": "Is this on sale?",
+    "chinese": "这个打折吗？",
+    "scene": "购物",
+    "alternative": "Is there a discount?"
+  },
+  {
+    "id": 23,
+    "category": "购物",
+    "english": "Could I get a bag?",
+    "chinese": "可以给我一个袋子吗？",
+    "scene": "购物",
+    "alternative": "Can I have a bag?"
+  },
+  {
+    "id": 24,
+    "category": "购物",
+    "english": "That is all, thanks.",
+    "chinese": "就这些，谢谢。",
+    "scene": "购物",
+    "alternative": "That is everything."
+  },
+  {
+    "id": 25,
+    "category": "点餐",
+    "english": "A table for two, please.",
+    "chinese": "请给我们一张两人桌。",
+    "scene": "点餐",
+    "alternative": "We need a table for two."
+  },
+  {
+    "id": 26,
+    "category": "点餐",
+    "english": "Could I see the menu?",
+    "chinese": "可以看一下菜单吗？",
+    "scene": "点餐",
+    "alternative": "Can I have the menu?"
+  },
+  {
+    "id": 27,
+    "category": "点餐",
+    "english": "What do you recommend?",
+    "chinese": "你推荐什么？",
+    "scene": "点餐",
+    "alternative": "What is good here?"
+  },
+  {
+    "id": 28,
+    "category": "点餐",
+    "english": "I would like this, please.",
+    "chinese": "我想要这个。",
+    "scene": "点餐",
+    "alternative": "I will have this."
+  },
+  {
+    "id": 29,
+    "category": "点餐",
+    "english": "No ice, please.",
+    "chinese": "请不要冰。",
+    "scene": "点餐",
+    "alternative": "Without ice, please."
+  },
+  {
+    "id": 30,
+    "category": "点餐",
+    "english": "Can I get this to go?",
+    "chinese": "这个可以打包吗？",
+    "scene": "点餐",
+    "alternative": "Can I take this away?"
+  },
+  {
+    "id": 31,
+    "category": "点餐",
+    "english": "Could we get the check?",
+    "chinese": "请结账。",
+    "scene": "点餐",
+    "alternative": "Can we have the bill?"
+  },
+  {
+    "id": 32,
+    "category": "点餐",
+    "english": "Is this spicy?",
+    "chinese": "这个辣吗？",
+    "scene": "点餐",
+    "alternative": "Is it hot?"
+  },
+  {
+    "id": 33,
+    "category": "点餐",
+    "english": "I am ready to order.",
+    "chinese": "我可以点餐了。",
+    "scene": "点餐",
+    "alternative": "We are ready."
+  },
+  {
+    "id": 34,
+    "category": "点餐",
+    "english": "Can I have some water?",
+    "chinese": "可以给我一些水吗？",
+    "scene": "点餐",
+    "alternative": "Water, please."
+  },
+  {
+    "id": 35,
+    "category": "点餐",
+    "english": "This is really good.",
+    "chinese": "这个真的很好吃。",
+    "scene": "点餐",
+    "alternative": "I really like this."
+  },
+  {
+    "id": 36,
+    "category": "点餐",
+    "english": "Could you leave out the cheese?",
+    "chinese": "可以不放奶酪吗？",
+    "scene": "点餐",
+    "alternative": "No cheese, please."
+  },
+  {
+    "id": 37,
+    "category": "机场",
+    "english": "Where is the check-in desk?",
+    "chinese": "值机柜台在哪里？",
+    "scene": "机场",
+    "alternative": "Where can I check in?"
+  },
+  {
+    "id": 38,
+    "category": "机场",
+    "english": "Can I see your passport?",
+    "chinese": "我可以看一下你的护照吗？",
+    "scene": "机场",
+    "alternative": "May I see your passport?"
+  },
+  {
+    "id": 39,
+    "category": "机场",
+    "english": "I have one bag to check.",
+    "chinese": "我有一件行李要托运。",
+    "scene": "机场",
+    "alternative": "I need to check one bag."
+  },
+  {
+    "id": 40,
+    "category": "机场",
+    "english": "Where is my gate?",
+    "chinese": "我的登机口在哪里？",
+    "scene": "机场",
+    "alternative": "Which gate is mine?"
+  },
+  {
+    "id": 41,
+    "category": "机场",
+    "english": "Is the flight on time?",
+    "chinese": "航班准时吗？",
+    "scene": "机场",
+    "alternative": "Is there a delay?"
+  },
+  {
+    "id": 42,
+    "category": "机场",
+    "english": "When does boarding start?",
+    "chinese": "什么时候开始登机？",
+    "scene": "机场",
+    "alternative": "What time do we board?"
+  },
+  {
+    "id": 43,
+    "category": "机场",
+    "english": "Where is baggage claim?",
+    "chinese": "行李领取处在哪里？",
+    "scene": "机场",
+    "alternative": "Where do I get my bag?"
+  },
+  {
+    "id": 44,
+    "category": "机场",
+    "english": "I have a connecting flight.",
+    "chinese": "我要转机。",
+    "scene": "机场",
+    "alternative": "I need to make a connection."
+  },
+  {
+    "id": 45,
+    "category": "机场",
+    "english": "Can I change my seat?",
+    "chinese": "我可以换座位吗？",
+    "scene": "机场",
+    "alternative": "Is another seat available?"
+  },
+  {
+    "id": 46,
+    "category": "机场",
+    "english": "My bag is missing.",
+    "chinese": "我的行李不见了。",
+    "scene": "机场",
+    "alternative": "I cannot find my bag."
+  },
+  {
+    "id": 47,
+    "category": "机场",
+    "english": "How long is the flight?",
+    "chinese": "飞行时间有多长？",
+    "scene": "机场",
+    "alternative": "How many hours is the flight?"
+  },
+  {
+    "id": 48,
+    "category": "机场",
+    "english": "Is there Wi-Fi on the plane?",
+    "chinese": "飞机上有无线网络吗？",
+    "scene": "机场",
+    "alternative": "Does the plane have Wi-Fi?"
+  },
+  {
+    "id": 49,
+    "category": "工作",
+    "english": "Can we talk for a minute?",
+    "chinese": "我们能聊一分钟吗？",
+    "scene": "工作",
+    "alternative": "Do you have a minute?"
+  },
+  {
+    "id": 50,
+    "category": "工作",
+    "english": "I will send it today.",
+    "chinese": "我今天会发过去。",
+    "scene": "工作",
+    "alternative": "You will get it today."
+  },
+  {
+    "id": 51,
+    "category": "工作",
+    "english": "Let us keep it simple.",
+    "chinese": "我们保持简单吧。",
+    "scene": "工作",
+    "alternative": "Let us not make it hard."
+  },
+  {
+    "id": 52,
+    "category": "工作",
+    "english": "What is the next step?",
+    "chinese": "下一步是什么？",
+    "scene": "工作",
+    "alternative": "What do we do next?"
+  },
+  {
+    "id": 53,
+    "category": "工作",
+    "english": "I need more time.",
+    "chinese": "我需要更多时间。",
+    "scene": "工作",
+    "alternative": "Can I have more time?"
+  },
+  {
+    "id": 54,
+    "category": "工作",
+    "english": "That works for me.",
+    "chinese": "这对我来说可以。",
+    "scene": "工作",
+    "alternative": "That is fine with me."
+  },
+  {
+    "id": 55,
+    "category": "工作",
+    "english": "Can you check this?",
+    "chinese": "你能检查一下吗？",
+    "scene": "工作",
+    "alternative": "Can you look at this?"
+  },
+  {
+    "id": 56,
+    "category": "工作",
+    "english": "I agree with you.",
+    "chinese": "我同意你。",
+    "scene": "工作",
+    "alternative": "You are right."
+  },
+  {
+    "id": 57,
+    "category": "工作",
+    "english": "Let us meet tomorrow.",
+    "chinese": "我们明天开会吧。",
+    "scene": "工作",
+    "alternative": "Can we meet tomorrow?"
+  },
+  {
+    "id": 58,
+    "category": "工作",
+    "english": "I will get back to you.",
+    "chinese": "我会回复你。",
+    "scene": "工作",
+    "alternative": "I will reply soon."
+  },
+  {
+    "id": 59,
+    "category": "工作",
+    "english": "We are on the same page.",
+    "chinese": "我们理解一致。",
+    "scene": "工作",
+    "alternative": "We agree on this."
+  },
+  {
+    "id": 60,
+    "category": "工作",
+    "english": "Could you explain that again?",
+    "chinese": "你能再解释一次吗？",
+    "scene": "工作",
+    "alternative": "Can you say that again?"
+  },
+  {
+    "id": 61,
+    "category": "工作",
+    "english": "I am working on it.",
+    "chinese": "我正在处理。",
+    "scene": "工作",
+    "alternative": "I am doing it now."
+  },
+  {
+    "id": 62,
+    "category": "工作",
+    "english": "We need to make a decision.",
+    "chinese": "我们需要做决定。",
+    "scene": "工作",
+    "alternative": "We need to decide."
+  },
+  {
+    "id": 63,
+    "category": "情绪表达",
+    "english": "I feel great today.",
+    "chinese": "我今天感觉很好。",
+    "scene": "情绪表达",
+    "alternative": "I am doing well today."
+  },
+  {
+    "id": 64,
+    "category": "情绪表达",
+    "english": "I am a little worried.",
+    "chinese": "我有点担心。",
+    "scene": "情绪表达",
+    "alternative": "I feel a bit worried."
+  },
+  {
+    "id": 65,
+    "category": "情绪表达",
+    "english": "I need a break.",
+    "chinese": "我需要休息一下。",
+    "scene": "情绪表达",
+    "alternative": "I need to rest."
+  },
+  {
+    "id": 66,
+    "category": "情绪表达",
+    "english": "That made me happy.",
+    "chinese": "那让我很开心。",
+    "scene": "情绪表达",
+    "alternative": "I am happy about that."
+  },
+  {
+    "id": 67,
+    "category": "情绪表达",
+    "english": "I am not sure how I feel.",
+    "chinese": "我不确定自己的感受。",
+    "scene": "情绪表达",
+    "alternative": "I do not know how I feel."
+  },
+  {
+    "id": 68,
+    "category": "情绪表达",
+    "english": "I am proud of you.",
+    "chinese": "我为你骄傲。",
+    "scene": "情绪表达",
+    "alternative": "You did a great job."
+  },
+  {
+    "id": 69,
+    "category": "情绪表达",
+    "english": "I feel much better now.",
+    "chinese": "我现在感觉好多了。",
+    "scene": "情绪表达",
+    "alternative": "I am better now."
+  },
+  {
+    "id": 70,
+    "category": "情绪表达",
+    "english": "I am having a hard day.",
+    "chinese": "我今天过得不太好。",
+    "scene": "情绪表达",
+    "alternative": "Today is hard for me."
+  },
+  {
+    "id": 71,
+    "category": "情绪表达",
+    "english": "Do not worry about it.",
+    "chinese": "别担心。",
+    "scene": "情绪表达",
+    "alternative": "It is okay."
+  },
+  {
+    "id": 72,
+    "category": "情绪表达",
+    "english": "I am excited about this.",
+    "chinese": "我对此很兴奋。",
+    "scene": "情绪表达",
+    "alternative": "I cannot wait."
+  },
+  {
+    "id": 73,
+    "category": "情绪表达",
+    "english": "I feel left out.",
+    "chinese": "我感觉被冷落了。",
+    "scene": "情绪表达",
+    "alternative": "I feel alone here."
+  },
+  {
+    "id": 74,
+    "category": "情绪表达",
+    "english": "I am happy for you.",
+    "chinese": "我替你开心。",
+    "scene": "情绪表达",
+    "alternative": "That is great for you."
+  },
+  {
+    "id": 75,
+    "category": "手机网络",
+    "english": "What is the Wi-Fi password?",
+    "chinese": "无线网络密码是什么？",
+    "scene": "手机网络",
+    "alternative": "Can I have the Wi-Fi password?"
+  },
+  {
+    "id": 76,
+    "category": "手机网络",
+    "english": "My phone is almost dead.",
+    "chinese": "我的手机快没电了。",
+    "scene": "手机网络",
+    "alternative": "My battery is low."
+  },
+  {
+    "id": 77,
+    "category": "手机网络",
+    "english": "Do you have a charger?",
+    "chinese": "你有充电器吗？",
+    "scene": "手机网络",
+    "alternative": "Can I use your charger?"
+  },
+  {
+    "id": 78,
+    "category": "手机网络",
+    "english": "The internet is slow.",
+    "chinese": "网络很慢。",
+    "scene": "手机网络",
+    "alternative": "The Wi-Fi is slow."
+  },
+  {
+    "id": 79,
+    "category": "手机网络",
+    "english": "Can you send me the link?",
+    "chinese": "你能把链接发给我吗？",
+    "scene": "手机网络",
+    "alternative": "Please share the link."
+  },
+  {
+    "id": 80,
+    "category": "手机网络",
+    "english": "I did not get your message.",
+    "chinese": "我没有收到你的消息。",
+    "scene": "手机网络",
+    "alternative": "Your message did not come through."
+  },
+  {
+    "id": 81,
+    "category": "手机网络",
+    "english": "Let me check my phone.",
+    "chinese": "让我看一下手机。",
+    "scene": "手机网络",
+    "alternative": "I will check on my phone."
+  },
+  {
+    "id": 82,
+    "category": "手机网络",
+    "english": "Can we do a video call?",
+    "chinese": "我们可以视频通话吗？",
+    "scene": "手机网络",
+    "alternative": "Can we call online?"
+  },
+  {
+    "id": 83,
+    "category": "手机网络",
+    "english": "Please turn off your phone.",
+    "chinese": "请关闭手机。",
+    "scene": "手机网络",
+    "alternative": "Please switch your phone off."
+  },
+  {
+    "id": 84,
+    "category": "手机网络",
+    "english": "I will share the photo.",
+    "chinese": "我会分享照片。",
+    "scene": "手机网络",
+    "alternative": "I will send the photo."
+  },
+  {
+    "id": 85,
+    "category": "手机网络",
+    "english": "The app is not working.",
+    "chinese": "这个应用不能用了。",
+    "scene": "手机网络",
+    "alternative": "The app does not work."
+  },
+  {
+    "id": 86,
+    "category": "手机网络",
+    "english": "I need to update the app.",
+    "chinese": "我需要更新应用。",
+    "scene": "手机网络",
+    "alternative": "The app needs an update."
+  },
+  {
+    "id": 87,
+    "category": "自我介绍",
+    "english": "My name is Tian.",
+    "chinese": "我叫天天。",
+    "scene": "自我介绍",
+    "alternative": "I am Tian."
+  },
+  {
+    "id": 88,
+    "category": "自我介绍",
+    "english": "I am from China.",
+    "chinese": "我来自中国。",
+    "scene": "自我介绍",
+    "alternative": "I come from China."
+  },
+  {
+    "id": 89,
+    "category": "自我介绍",
+    "english": "I work in design.",
+    "chinese": "我从事设计工作。",
+    "scene": "自我介绍",
+    "alternative": "I am a designer."
+  },
+  {
+    "id": 90,
+    "category": "自我介绍",
+    "english": "I am learning English.",
+    "chinese": "我正在学英语。",
+    "scene": "自我介绍",
+    "alternative": "I study English."
+  },
+  {
+    "id": 91,
+    "category": "自我介绍",
+    "english": "I like reading and writing.",
+    "chinese": "我喜欢阅读和写作。",
+    "scene": "自我介绍",
+    "alternative": "I enjoy books and writing."
+  },
+  {
+    "id": 92,
+    "category": "自我介绍",
+    "english": "I live in Shanghai.",
+    "chinese": "我住在上海。",
+    "scene": "自我介绍",
+    "alternative": "My home is in Shanghai."
+  },
+  {
+    "id": 93,
+    "category": "自我介绍",
+    "english": "I started this year.",
+    "chinese": "我是今年开始的。",
+    "scene": "自我介绍",
+    "alternative": "I began this year."
+  },
+  {
+    "id": 94,
+    "category": "自我介绍",
+    "english": "I am here to learn.",
+    "chinese": "我是来学习的。",
+    "scene": "自我介绍",
+    "alternative": "I came here to learn."
+  },
+  {
+    "id": 95,
+    "category": "自我介绍",
+    "english": "Nice to meet you.",
+    "chinese": "很高兴认识你。",
+    "scene": "自我介绍",
+    "alternative": "Good to meet you."
+  },
+  {
+    "id": 96,
+    "category": "自我介绍",
+    "english": "I run a small business.",
+    "chinese": "我经营一家小公司。",
+    "scene": "自我介绍",
+    "alternative": "I have a small business."
+  },
+  {
+    "id": 97,
+    "category": "自我介绍",
+    "english": "I make videos online.",
+    "chinese": "我在网上做视频。",
+    "scene": "自我介绍",
+    "alternative": "I create online videos."
+  },
+  {
+    "id": 98,
+    "category": "自我介绍",
+    "english": "I am interested in simple English.",
+    "chinese": "我对简单英语感兴趣。",
+    "scene": "自我介绍",
+    "alternative": "I like simple English."
+  },
+  {
+    "id": 99,
+    "category": "自我介绍",
+    "english": "Let me tell you about myself.",
+    "chinese": "让我介绍一下自己。",
+    "scene": "自我介绍",
+    "alternative": "Here is a little about me."
+  },
+  {
+    "id": 100,
+    "category": "自我介绍",
+    "english": "I hope we can learn together.",
+    "chinese": "希望我们可以一起学习。",
+    "scene": "自我介绍",
+    "alternative": "Let us learn together."
+  }
+]

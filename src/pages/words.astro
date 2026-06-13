@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import words from '../data/words.json';
+---
+<BaseLayout title="核心词表" description="首批 300 个现代高频英语词，包含中文、词性、级别、搭配与双语例句。">
+  <PageHero eyebrow="Core Words · 850 → 1500 → 2000" title="核心词表" description="先学最有用、最能组合的词。首版 300 词覆盖 A1、A2 和 B1。" count="300 words" />
+  <section class="content-section">
+    <div class="container">
+      <div class="filter-bar">
+        <input id="word-filter" type="search" placeholder="搜索英文或中文意思…" aria-label="搜索词表" />
+        <div class="filter-chips" id="level-filter"><button class="active" data-level="all">全部</button><button data-level="A1">A1</button><button data-level="A2">A2</button><button data-level="B1">B1</button></div>
+        <span id="result-count">{words.length} 个词</span>
+      </div>
+      <div class="word-grid" id="word-grid">
+        {words.map((item) => <article class="word-card" data-search={`${item.word} ${item.chinese} ${item.collocations.join(' ')}`.toLowerCase()} data-level={item.level}>
+          <div class="word-top"><div><h2>{item.word}</h2><p>{item.chinese}</p></div><span class={`level ${item.level.toLowerCase()}`}>{item.level}</span></div>
+          <div class="pos">{item.partOfSpeech}</div>
+          <div class="collocations">{item.collocations.map((text) => <span>{text}</span>)}</div>
+          <div class="example"><strong>{item.example}</strong><span>{item.exampleChinese}</span></div>
+        </article>)}
+      </div>
+      <div class="empty-state" id="empty-state" hidden>没有找到匹配的词。试试更短的关键词。</div>
+    </div>
+  </section>
+  <script is:inline>
+    const input = document.querySelector('#word-filter');
+    const cards = [...document.querySelectorAll('.word-card')];
+    const count = document.querySelector('#result-count');
+    const empty = document.querySelector('#empty-state');
+    let level = 'all';
+    function filterWords() {
+      const query = input.value.trim().toLowerCase();
+      let shown = 0;
+      cards.forEach(card => {
+        const show = (!query || card.dataset.search.includes(query)) && (level === 'all' || card.dataset.level === level);
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      count.textContent = `${shown} 个词`;
+      empty.hidden = shown > 0;
+    }
+    input.addEventListener('input', filterWords);
+    document.querySelector('#level-filter').addEventListener('click', event => {
+      if (!event.target.matches('button')) return;
+      document.querySelectorAll('#level-filter button').forEach(button => button.classList.remove('active'));
+      event.target.classList.add('active');
+      level = event.target.dataset.level;
+      filterWords();
+    });
+  </script>
+</BaseLayout>

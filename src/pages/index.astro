@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const entries = [
+  { href: '/words', num: '01', title: '核心词表', en: 'Core Words', text: '从首批 300 个词开始，按 A1 / A2 / B1 学习搭配与例句。', color: 'green' },
+  { href: '/simple-expressions', num: '02', title: '简单表达', en: 'Say It Simply', text: '把复杂、书面的表达，换成自然、直接的日常英语。', color: 'yellow' },
+  { href: '/daily-sentences', num: '03', title: '高频口语', en: 'Daily Sentences', text: '覆盖工作、购物、点餐、机场和手机网络等真实场景。', color: 'blue' },
+  { href: '/readings', num: '04', title: '分级阅读', en: 'Easy Readings', text: '用简单自然的短文，让核心词在上下文中真正变得熟悉。', color: 'coral' },
+];
+---
+<BaseLayout>
+  <section class="home-hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Modern Basic English · For Chinese Learners</div>
+        <h1><span>用简单的词，</span><br />说真正想说的话。</h1>
+        <p class="hero-lead">用 2000 个高频英语词，把复杂中文说成简单自然的英语。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="/words">开始学习首批 300 词</a>
+          <a class="button secondary" href="/simple-expressions">看看如何简单表达</a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>300</strong><span>首批核心词</span></div>
+          <div><strong>100</strong><span>高频口语</span></div>
+          <div><strong>10</strong><span>Level 1 阅读</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-label">把它说简单</div>
+        <p class="complex">I am experiencing anxiety.</p>
+        <div class="turn-arrow">↓</div>
+        <p class="simple-sentence">I feel worried.</p>
+        <div class="word-chips"><span>I</span><span>feel</span><span>worried</span></div>
+        <div class="card-note"><strong>3 个常用词</strong><span>自然、直接、能马上使用</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="path-section">
+    <div class="container">
+      <div class="section-heading split">
+        <div><div class="eyebrow">A Low-Stress Path</div><h2>一条难度很低的升级路径</h2></div>
+        <p>不追求一次记住所有单词。每一级都先让你能表达，再逐步增加精度和现代生活词汇。</p>
+      </div>
+      <div class="path-grid">
+        <article class="path-card active"><span>起点</span><strong>850</strong><h3>说清基本意思</h3><p>覆盖最核心的动作、事物、性质与连接词。</p><div class="path-progress"><i style="width:42%"></i></div></article>
+        <article class="path-card"><span>进阶</span><strong>1500</strong><h3>处理日常生活</h3><p>加入工作、旅行、网络和社交中的高频词。</p><div class="path-progress"><i style="width:75%"></i></div></article>
+        <article class="path-card"><span>目标</span><strong>2000</strong><h3>自然表达观点</h3><p>足以应对大多数日常口语，并继续自主扩展。</p><div class="path-progress"><i style="width:100%"></i></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-section">
+    <div class="container why-grid">
+      <div>
+        <div class="eyebrow">Why 2,000 Words?</div>
+        <h2>口语的关键，不是知道更多难词</h2>
+        <p>真实对话高度重复。高频词配合常见搭配，可以组合出大量实用表达。先掌握最常用的 2000 个词，你就能更快开口、解释、提问和交流。</p>
+      </div>
+      <div class="why-list">
+        <article><span>01</span><div><h3>高频词反复出现</h3><p>它们是日常对话、消息、视频和简单阅读的共同基础。</p></div></article>
+        <article><span>02</span><div><h3>简单词也能表达复杂意思</h3><p>不知道精确词时，可以用已知词解释它，而不是停止交流。</p></div></article>
+        <article><span>03</span><div><h3>先建立流利度，再增加精度</h3><p>能自然使用基础词，比只会识别大量难词更接近真实能力。</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="entries-section">
+    <div class="container">
+      <div class="section-heading"><div class="eyebrow">Start Here</div><h2>四个入口，一起练习</h2></div>
+      <div class="entry-grid">
+        {entries.map((item) => <a class={`entry-card ${item.color}`} href={item.href}>
+          <span class="entry-num">{item.num}</span><div><small>{item.en}</small><h3>{item.title}</h3><p>{item.text}</p></div><b>→</b>
+        </a>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container cta-card"><div><span>今天只做一件小事</span><h2>先学会 10 个能马上使用的词。</h2></div><a class="button light" href="/words">打开核心词表 →</a></div>
+  </section>
+</BaseLayout>
