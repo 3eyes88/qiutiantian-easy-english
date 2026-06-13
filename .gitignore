@@ -24,3 +24,7 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# local deployment tools
+work/gh-cli/
+work/github_known_hosts
